@@ -26,7 +26,7 @@
 | 8 | To Vima, 23 December 2026 | OPENED AND CONTENT CHECKED | Updated hearing account inspected. |
 | 9 | NCA Java4Shell advisory, 18 November 2026 | OPENED AND CONTENT CHECKED | CVE identifier, technical summary and recommendations inspected. |
 | 10 | CERT-EU Advisory 2026-021 | OPENED AND CONTENT CHECKED | Technical conditions, affected versions and recommendations inspected. |
-| 11 | eKathimerini, 4 December 2026, suspicious activity report | NOT VERIFIED IN FULL | Direct page was not accessible in this pass. Do not rely on it where another accessible source supports the same point. |
+| 11 | Euro2day, 4 December 2026, initial GSIS alert | OPENED AND CONTENT CHECKED | Reports suspicious activity on GSIS services and notification of the NIS and NCA. |
 | 12 | eKathimerini, 4 December 2026, possible data breach report | OPENED AND CONTENT CHECKED | Reported Java hypothesis and unresolved data-compromise question inspected. |
 | 13 | eKathimerini, 7 December 2026, NCA website denial | OPENED AND CONTENT CHECKED | NCA denial and stated network separation inspected. |
 | 14 | eKathimerini, 8 December 2026, AI tools / ARTEX | OPENED AND CONTENT CHECKED | Successful access to at least one system segment, attempted access elsewhere and unnamed-source ARTEX claims inspected. |
