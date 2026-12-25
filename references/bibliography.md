@@ -62,6 +62,8 @@
 
 37. National Institute of Standards and Technology. National Vulnerability Database, CVE-2026-114938. Record consulted for the vulnerability entry referenced in the NCA newsletter. https://nvd.nist.gov/vuln/detail/CVE-2026-114938
 
+38. Euro2day. “Supreme Court: New probe into wiretapping after Dilian testimony.” 11 December 2026. Reports the Supreme Court Prosecutor's assignment of a deputy prosecutor to assess new evidence and whether grounds existed to reopen the archived investigation concerning the National Intelligence Service. https://www.euro2day.gr/en/article/2384418/supreme-court-new-probe-into-wiretapping-after-dil
+
 ## Source-quality and currency notes
 
 - The PACE document numbered 16470 is a 2026 monitoring report on Greece's Council of Europe membership obligations. It is not titled “Spyware and state surveillance.”
