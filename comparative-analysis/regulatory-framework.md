@@ -23,7 +23,7 @@ Directive (EU) 2022/2555 (NIS2) is transposed in Greece by **Law 5160/2024, Gove
 
 Article 3(2)(f)(aa) of Law 5160/2024 includes **central-government bodies**, as defined by reference to Law 4270/2014, regardless of size. Article 4(1)(d) classifies the entities referred to in that provision as essential entities. The National Registry procedure published on the Greek Government's Mitos portal also expressly includes central-government bodies in the registration process.
 
-Article 3(6), however, excludes public-administration entities carrying out activities in national security, public order, defence or law enforcement, including specified criminal-law activities. Article 30(2)(b) also provides for the possibility of specified exemptions by joint ministerial decision. The precise entity, function and any applicable exemption must therefore be checked. The existence of a cyber incident does not itself settle this scope analysis.
+Article 3(6), however, excludes public-administration entities carrying out activities in national security, public order, defence or law enforcement, including specified criminal-law activities. Article 30(2)(b) permits exemptions by joint ministerial decision only for the entities and activities specified in that provision and subject to its statutory conditions. It is not a blanket exemption for government bodies. The precise entity, function and any applicable decision must therefore be checked. The existence of a cyber incident does not itself settle this scope analysis.
 
 For the Ministries of Foreign Affairs and Justice, their status as central-government bodies makes NIS2 a relevant legal framework to examine. This repository does **not** claim to have established their precise registration, system-level scope, any applicable exclusion or formal supervisory designation. Those matters require authoritative entity-level evidence.
 
@@ -35,7 +35,7 @@ The NIS2 measures provide a suitable framework for examining vulnerability manag
 
 ### Public-administration fines and due process
 
-Article 26(8) of Law 5160/2024 provides a specific administrative-fine range of **€20,000 to €500,000** for entities referred to in Article 3(2)(f) that are subject to the obligations in Part A. This is distinct from the general NIS2 fine ceilings applicable to other essential and important entities under Article 26(4) and (5).
+Article 26(8) of Law 5160/2024 provides a specific administrative-fine range of **€20,000 to €500,000** for covered public-administration entities referred to in Article 3(2)(f), including central-government bodies and first- and second-degree local-government organisations, subject to the statutory conditions and the obligations in Part A. This is distinct from the general NIS2 fine ceilings applicable to other essential and important entities under Article 26(4) and (5).
 
 Article 26(2) requires a specifically reasoned decision by the Governor of the National Cybersecurity Authority after the affected party has been called to a hearing. Article 26(3) provides for notification, publication and judicial challenge. The statutory range is not a prediction that a fine will be imposed. A penalty requires an established infringement, correct entity and legal classification, competent procedure and an individual assessment.
 
