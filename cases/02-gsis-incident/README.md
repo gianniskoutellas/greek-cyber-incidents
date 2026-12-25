@@ -19,7 +19,7 @@ There is an important distinction between that reported hypothesis and what has 
 ### CVE source note: CVE-2026-114938
 The technical descriptions associated with CVE-2026-114938 are not consistent across the sources reviewed. The National Cybersecurity Authority's dedicated advisory, CERT-EU Advisory 2026-021 and a dormakaba security advisory describe a memory-corruption issue in the Java Virtual Machine's accelerated Base64 decoder. By contrast, the NCA newsletter table and the Cyber Security Agency of Singapore describe the Java Compiler component and a heap-based buffer overflow. Both sets of sources use the same CVE identifier [9, 10, 39, 40].
 
-This is not treated as a confirmed typo. The available material does not establish whether the difference reflects an upstream CVE data issue, product-specific descriptions, a publication error or another explanation. The discrepancy remains unresolved. None of these sources establishes that GSIS used an affected deployment or that CVE-2026-114938 was exploited during the incident. See the [source verification log](../../methodology/source-verification-log.md) for the comparison.
+The Compiler description is an outlier against the stronger technical evidence. This repository records the discrepancy transparently and adopts the Base64-decoder description as the best-supported account. None of these sources establishes that GSIS used an affected deployment or that CVE-2026-114938 was exploited during the incident. See the [source verification log](../../methodology/source-verification-log.md) for the comparison.
 
 ### What the public record does not establish
 - Whether GSIS used an affected Java/OpenJDK product and version.
@@ -36,7 +36,7 @@ This is not treated as a confirmed typo. The available material does not establi
 3. Were patches tested, prioritised and deployed within risk-based timeframes?
 4. Were compensating controls used where immediate patching was not possible?
 5. Were logging, detection and incident-response processes adequate?
-6. Were incident-reporting and escalation duties assessed by the competent entity?
+6. Were incident-reporting and escalation duties assessed by the competent entity against the criteria in Decision 37895 ΕΞ 2026? [47]
 
 These questions identify evidence that would be needed for a control assessment. They are not findings that GSIS lacked any of these controls.
 
@@ -46,7 +46,7 @@ Law 5160/2024 and NIS2 may be relevant depending on the responsible legal entity
 ### Assessment
 The case offers a useful way to examine vulnerability-management governance because the Authority's Java advisory preceded the incident and media reporting later attributed a possible Java route to an official source. But the public evidence does not connect the advisory's CVE to the GSIS compromise.
 
-The official statements of 8 and 10 December said that services remained operational and that no data breach or personal-data leak had been identified at those respective points. Media reporting separately described access to at least one system segment and possible ARTEX use. These accounts answer different questions and do not amount to a final forensic picture. The central analytical task is therefore to test the reported Java hypothesis against asset inventories, affected versions, patch records and forensic evidence.
+The official statements of 8 and 10 December said that services remained operational and that no data breach or personal-data leak had been identified at those respective points. Media reporting separately described access to at least one system segment and possible ARTEX use. These accounts answer different questions and do not amount to a final forensic picture. The central analytical task is therefore to test the reported Java hypothesis against asset inventories, affected versions, patch records and forensic evidence. Decision 37895 ΕΞ 2026 now specifies the significant-incident criteria and reporting process under Law 5160/2024. The public record does not disclose GSIS's formal significance assessment or CSIRT notification record [47].
 
 ### Sources
 See [bibliography](../../references/bibliography.md), particularly the National Cybersecurity Authority's 18 November advisory, Kathimerini reporting dated 4–8 December and the Ministry's official press release of 10 December 2026.
