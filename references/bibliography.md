@@ -80,6 +80,7 @@
 
 47. Greece. Decision 37895 ΕΞ 2026, Government Gazette B' 7601, 16 December 2026. “Criteria and conditions for classifying an incident as significant and specific terms and procedure for reporting significant incidents” under Law 5160/2024 and Commission Implementing Regulation (EU) 2024/2690. Official Gazette PDF: https://cyber.gov.gr/wp-content/uploads/2026/12/161216_%CE%A6%CE%95%CE%9A_%CE%A4%CE%95%CE%A5%CE%A7%CE%9F%CE%A3-%CE%92_%CE%91%CF%81-%CE%A6%CE%A5%CE%9B%CE%9B%CE%9F%CE%A5_7601_%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97_20260207601-1.pdf
 
+
 41. National Cybersecurity Authority of Greece. “Ελληνική Νομοθεσία για την κυβερνοασφάλεια.” Official, current legislation register reviewed on 25 December 2026. The register lists Circular 28427/30 July 2026 on vulnerability management, Circular 20718/8 June 2026 on public-sector cybersecurity measures and Decision 37895 ΕΞ 2026, Government Gazette B' 7601/16 December 2026, on significant-incident classification and reporting. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
 
 ## Source-quality and currency notes
