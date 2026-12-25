@@ -1,16 +1,18 @@
 # Ministry-related reporting — Identity and access governance analysis
 
 ## 1. Scope
-This note examines control implications of CrowdStrike's October 2026 report about an unnamed Greek government entity. It does not assume that the entity was the Ministry of Foreign Affairs or the Ministry of Justice. The original report should remain distinct from the National Cybersecurity Authority's public statement concerning attempts against the two ministries.
+This note considers the identity and access management implications of CrowdStrike's October 2026 report about an unnamed Greek government entity. It does not assume that the entity was the Ministry of Foreign Affairs or the Ministry of Justice. CrowdStrike's report is also kept separate from the National Cybersecurity Authority's statement about attempts against the two ministries.
 
-## 2. What CrowdStrike reported
-CrowdStrike described an intrusion at an unnamed Greek government entity. It reported that the operator supplied an agent with a 2022 directory export containing authentication keys that CrowdStrike assessed were likely not rotated after export. The report states that the keys were used to forge an administrator token and access mailboxes. It also describes VPN configuration information recovered from sent mail and a VPN client key that the operator said originated from a May 2024 email leak.
+## 2. The CrowdStrike account
+CrowdStrike described an intrusion at an unnamed Greek government entity. According to the report, the operator supplied an agent with a 2022 directory export containing authentication keys. CrowdStrike assessed that the keys were likely not rotated after the export. The report says they were later used to forge an administrator token and access mailboxes.
 
-The report's details are threat-intelligence findings published by CrowdStrike. The victim's identity is not disclosed in the original article. The report does not establish which ministry, agency or legal entity was affected.
+CrowdStrike also described VPN configuration information recovered from sent mail and a VPN client key that the operator said originated from a May 2024 email leak.
 
-## 3. Control domains and assessment questions
+These are findings as reported by the vendor. The original article does not identify the affected entity, and the repository has no independent access to the underlying logs or forensic material.
 
-| Control domain | Governance question | Evidence required |
+## 3. Control areas raised by the report
+
+| Control area | Governance question | Evidence required |
 |---|---|---|
 | Credential lifecycle | Are authentication secrets tracked from creation through rotation, revocation and disposal? | Credential inventory, ownership, age and revocation evidence. |
 | Export governance | Are directory exports and backups controlled, protected and securely disposed of? | Data-export policy, access logs, retention and deletion records. |
@@ -22,14 +24,17 @@ The report's details are threat-intelligence findings published by CrowdStrike. 
 | Monitoring and response | Are identity, endpoint and remote-access events correlated and investigated? | Logging architecture, detection coverage and incident-response records. |
 
 ## 4. Mapping to control frameworks
-These control themes can be discussed using:
+The issues can be mapped to established control frameworks as a way of organising further assessment:
+
 - **NIST SP 800-53 Rev. 5:** AC (Access Control), IA (Identification and Authentication), AU (Audit and Accountability), CM (Configuration Management), IR (Incident Response), MP (Media Protection), and SC (System and Communications Protection).
 - **ISO/IEC 27001:2022 Annex A:** organisational and technological controls relating to access control, identity management, authentication information, access rights, logging, monitoring, configuration management, information deletion and incident management.
 
-This is a thematic mapping, not a formal statement of conformity. Exact control selection depends on the system, risk and control baseline.
+This is a thematic mapping, not a formal statement of conformity. The relevant control set would depend on the system, risk and chosen baseline.
 
-## 5. Provisional assessment
-If the report accurately describes authentication material remaining usable after a long period and being used to obtain privileged access, it would raise significant questions about credential lifecycle, privileged identity and secret-management governance. However, the available public evidence is a vendor report concerning an unnamed victim. This repository cannot test the underlying logs, confirm the victim's identity or establish the operation of the affected organisation's internal controls.
+## 5. Assessment
+If the report accurately describes authentication material remaining usable after a long period and being used to obtain privileged access, it raises significant questions about credential lifecycle, privileged identity and secret-management governance.
+
+That remains a conditional assessment. The public evidence is a vendor report about an unnamed victim. This repository cannot test the underlying logs, confirm the victim's identity or establish how the affected organisation's internal controls were designed or operated.
 
 ## 6. Evidence needed for a defensible finding
 - Authoritative confirmation of the victim's identity and incident scope.
@@ -41,4 +46,4 @@ If the report accurately describes authentication material remaining usable afte
 - Incident-response and remediation records.
 
 ## 7. Sources
-CrowdStrike's original report is listed in the [bibliography](../../references/bibliography.md). Related ministry-attempt reporting is documented separately in the [case overview](README.md).
+CrowdStrike's original report is listed in the [bibliography](../../references/bibliography.md). Reporting about the ministry attempts is documented separately in the [case overview](README.md).
