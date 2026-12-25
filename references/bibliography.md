@@ -4,7 +4,7 @@
 
 ## Predatorgate
 1. Parliamentary Assembly of the Council of Europe. *The honouring of membership obligations to the Council of Europe by Greece*, Doc. 16470, 10 September 2026. The report discusses the Predator scandal in section 9, including the 2026 first-instance convictions and institutional accountability concerns. https://pace.coe.int/en/files/36273/html
-2. Parliamentary Assembly of the Council of Europe. Resolution 2513 (2023), *Pegasus and similar spyware and secret State surveillance*, adopted 11 October 2023. https://pace.coe.int/en/files/331 ponemos
+2. Parliamentary Assembly of the Council of Europe. Resolution 2513 (2023), *Pegasus and similar spyware and secret State surveillance*, adopted 11 October 2023. https://pace.coe.int/en/files/33116/html
 3. OCCRP / Inside Story. “Greek Court Hands Down Maximum Sentences in ‘Predator’ Spyware Case, Orders More Prosecutions.” February 2026. https://www.occrp.org/en/news/greek-court-hands-down-maximum-sentences-in-predator-spyware-case-orders-more-prosecutions
 4. OCCRP / Inside Story. “Spyware Company Founder Says Greek Intelligence Service Bought ‘Predator’ Software.” 11 December 2026. Reports defence assertions in appeal proceedings. https://www.occrp.org/en/news/spyware-company-founder-says-greek-intelligence-service-bought-predator-software
 5. OCCRP / Inside Story. “Documents Link Greek Spy Agency to Predator Spyware.” 22 December 2026. Reports documents presented by defence counsel; allegations remain subject to judicial evaluation. https://www.occrp.org/en/news/documents-link-greek-spy-agency-to-predator-spyware
