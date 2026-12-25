@@ -54,6 +54,8 @@
 33. ISO. ISO/IEC 27001:2022, Information security management systems — Requirements. https://www.iso.org/standard/27001
 34. NIST. SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations. https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 
+41. National Cybersecurity Authority of Greece. “Ελληνική Νομοθεσία για την κυβερνοασφάλεια.” Official, current legislation register reviewed on 25 December 2026. The register lists Circular 28427/30 July 2026 on vulnerability management, Circular 20718/8 June 2026 on public-sector cybersecurity measures and Decision 37895 ΕΞ 2026, Government Gazette B' 7601/16 December 2026, on significant-incident classification and reporting. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
+
 ## G. Additional source records
 
 35. eKathimerini. “Bid to reopen Predator spyware investigation rejected.” 18 November 2026. Reports the Supreme Court Prosecutor's rejection of a September complaint seeking to reopen the archived investigation. https://www.ekathimerini.com/news/1321667/
