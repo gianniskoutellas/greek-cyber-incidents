@@ -7,7 +7,7 @@
 **Author:** Ioannis Koutellas
 
 ## Executive brief
-A concise overview of the research question, case selection, principal findings and limitations is available in the [Executive Research Brief](EXECUTIVE_BRIEF.md). The [source verification log](methodology/source-verification-log.md) records the status of the finalisation checks.
+A concise overview of the research question, case selection, principal findings and limitations is available in the [Executive Research Brief](EXECUTIVE_BRIEF.md). The [source verification log](methodology/source-verification-log.md) records the status of the finalisation checks. The [claim assessment register](methodology/claim-assessment-register.md) maps material incident and legal claims to their supporting sources.
 
 ## Why this research
 This project examines three Greek cases that raise different questions about the relationship between cybersecurity, public institutions and accountability.
@@ -43,9 +43,9 @@ Several issues in these cases could easily be overstated. This repository takes 
 
 - CrowdStrike's original report does not name its Greek government victim. Media reporting that links the victim to a named ministry is attributed as secondary reporting.
 - The National Cybersecurity Authority's statement of 1 December 2026 about attempts against the Ministries of Foreign Affairs and Justice is treated separately from CrowdStrike's report.
-- The dedicated NCA Java4Shell advisory and CERT-EU describe CVE-2026-114938 as a Base64-decoding vulnerability. A separate NCA newsletter table entry and Singapore CSA advisory describe a Java Compiler component issue under the same identifier. The discrepancy is recorded and remains unresolved.
+- The dedicated NCA Java4Shell advisory, CERT-EU, CISA and vendor advisory describe CVE-2026-114938 as a Base64-decoding memory-corruption vulnerability. The NCA newsletter table and Singapore CSA advisory instead describe a Java Compiler component issue under the same identifier. The latter is an outlier against the stronger technical evidence. The repository records the discrepancy and explains why the Base64-decoder description is treated as best supported.
 - The GSIS Java theory remains a reported hypothesis. Public sources do not identify the affected product and version, establish the exploit path or confirm the patch state.
-- Greek Law 5160/2024 is considered using its Greek article numbering, including the central-government scope and public-administration penalty provisions.
+- Greek Law 5160/2024 is considered using its Greek article numbering, including the central-government scope and public-administration penalty provisions. The analysis incorporates the National Cybersecurity Requirements Framework, the public-sector and vulnerability-management circulars and the December 2026 significant-incident reporting decision.
 - None of the cases is treated as automatic proof of a NIS2, GDPR or other legal infringement.
 
 ## Scope and integrity
