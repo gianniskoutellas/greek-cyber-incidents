@@ -57,7 +57,14 @@ This checklist is for the repository owner's final review. The project is not ma
 - [ ] Ensure the claim register and risk register are consistent with the case studies.
 - [ ] Add a dated change note whenever a material correction is made.
 
-## 6. Publication decision
+## 6. Automated structural checks completed on 25 December 2026
+- [x] Confirmed 18 Markdown files exist in the repository.
+- [x] Checked relative Markdown file links: zero broken paths detected.
+- [x] Checked bibliography numbering: 34 entries, sequential with no numbering gaps.
+- [ ] Manually open and visually inspect every external source link.
+- [ ] Check GitHub rendering of tables, long links and headings on desktop/mobile. Automated path checks do not validate visual rendering or external-link availability.
+
+## 7. Publication decision
 - [ ] Owner has reviewed and approved every case study.
 - [ ] Owner has reviewed and approved the legal framework.
 - [ ] Owner has reviewed the source register.
