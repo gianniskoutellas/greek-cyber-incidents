@@ -1,7 +1,7 @@
 # Ministry-related incidents — NIS2 / Law 5160/2024 assessment
 
 ## 1. Executive conclusion
-Greek Law 5160/2024 is directly relevant to examine because Article 3(2)(στ)(στα) includes central-government bodies regardless of size and Article 4(1)(δ) classifies those entities as essential entities. The law also contains exclusions for specified public-administration activities and allows certain exemptions. The exact entity, function and system must therefore be identified before a breach can be assessed.
+Greek Law 5160/2024 is directly relevant to examine because Article 3(2)(στ)(στα) includes central-government bodies, as defined by Law 4270/2014, within the relevant Annex I or II sectors regardless of size. Article 4(1)(δ) classifies entities referred to in that subparagraph as essential entities. The sector and entity tests must be read together. This does not establish that every system, function or department is automatically in scope. The law also contains exclusions for specified public-administration activities and allows certain exemptions. The exact entity, function and system must therefore be identified before a breach can be assessed.
 
 The National Cybersecurity Authority's 1 December 2026 statement said attempts against the Ministries of Foreign Affairs and Justice were handled, critical systems were protected and effects did not spread. That statement is evidence of the Authority's public account of the response. It is not a published finding that every relevant NIS2 control operated effectively.
 
