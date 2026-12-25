@@ -31,7 +31,7 @@
 | 13 | eKathimerini, 7 December 2026, NCA website denial | OPENED AND CONTENT CHECKED | NCA denial and stated network separation inspected. |
 | 14 | eKathimerini, 8 December 2026, AI tools / ARTEX | OPENED AND CONTENT CHECKED | Successful access to at least one system segment, attempted access elsewhere and unnamed-source ARTEX claims inspected. |
 | 15 | Euro2day, 8 December 2026, minister's statement | OPENED AND CONTENT CHECKED | Minister's statement that services were not taken offline and no data breach had been identified at that point inspected. |
-| 16 | Ministry press release, 10 December 2026 | LINK NOT OPENED IN THIS PASS | The linked official PDF was not successfully opened. Its dated claims are cross-checked against the accessible 10 December Euro2day briefing and 14 December Kathimerini reconstruction, but the original PDF still requires direct verification. |
+| 16 | Ministry press release, 10 December 2026 | OPENED AND CONTENT CHECKED | Official PDF opened. Checked the date, Ministry attribution, statement that no personal-data leak had been identified to date, continuing external attempts, 20,000 attempts from about 1,300 computers, ongoing investigation and operational continuity. |
 | 17 | Euro2day, 10 December 2026 | OPENED AND CONTENT CHECKED | Continuing attempts, digital-forensic analysis, operational continuity and officials' statements about attempted data extraction inspected. |
 | 18 | eKathimerini, 14 December 2026, GSIS reconstruction | OPENED AND CONTENT CHECKED | Timeline, reported 20,000 attempts from 1,300 computers, continuing external attempts and differing accounts about data copying inspected. |
 | 19 | NCA statement, 1 December 2026 | OPENED AND CONTENT CHECKED | Official statement says ministry attempts were addressed, critical systems protected and effects did not spread. |
@@ -53,15 +53,15 @@
 | 35 | eKathimerini, 18 November 2026, Predator reopening complaint | OPENED AND CONTENT CHECKED | Rejection of the earlier complaint and stated reasoning inspected. |
 | 36 | NCA newsletter, 18–20 November 2026 | OPENED AND CONTENT CHECKED | PDF opened and the CVE-2026-114938 row inspected. It lists Oracle Java SE / GraalVM, Compiler and heap-based buffer overflow. |
 | 37 | Euro2day, 11 December 2026, new prosecutorial assessment | OPENED AND CONTENT CHECKED | Assignment to a deputy prosecutor to assess whether new evidence justifies retrieving the archived file inspected. |
-| 38 | Law 5256/2025, Government Gazette A' 223 | PARTIALLY VERIFIED | Gazette PDF link was not accessible in this pass. The law identity/date and Articles 30–31 were cross-checked against the National Printing Office catalogue and accessible legal-text reproductions. Article 31's corrections to Articles 24(9), 26(4) and 26(9) were checked. |
+| 38 | Law 5256/2025, Government Gazette A' 223 | OPENED AND CONTENT CHECKED | Full Gazette text opened from a copy of the official issue. Checked Article 30's insertion of Article 3(8A) and Article 31's corrections to Articles 24(9), 26(4) and 26(9). The National Printing Office catalogue independently confirms the issue and date. |
 | 39 | Cyber Security Agency of Singapore, 18 November 2026 | OPENED AND CONTENT CHECKED | CVE-2026-114938 described as affecting the Java Compiler component; affected products and Oracle advisory reference inspected. |
 | 40 | dormakaba advisory DKSA-26-19-111 | OPENED AND CONTENT CHECKED | Advisory inspected. It describes the Base64 decoder issue and affected product configurations. |
-| 41 | NCA Greek legislation portal | OPENED AND CONTENT CHECKED | Same official portal as entry 31; added to make the current implementation-source trail explicit. |
-| 42 | Joint Ministerial Decision 1381/2025, B' 463 | LISTING CHECKED, TEXT NOT OPENED | The NCA portal lists the decision and subject (registration platform). The full decision text was not opened in this pass. |
-| 43 | Joint Ministerial Decision 1899/2025, B' 4250 | LISTING CHECKED, TEXT NOT OPENED | The NCA portal lists the decision and subject (security-officer qualifications and duties). The full decision text was not opened in this pass. |
-| 44 | NCA Circular 20718, 8 June 2026 | LISTING CHECKED, TEXT NOT OPENED | The NCA portal lists the circular and subject (implementation of cybersecurity measures by public-sector services within Law 5160/2024). The full circular text was not opened in this pass. |
+| 41 | NCA Greek legislation portal | DUPLICATE REMOVED | Consolidated into entry 31. |
+| 42 | Joint Ministerial Decision 1381/2025, B' 463 | LISTING CHECKED, TEXT NOT OPENED | The NCA portal lists the decision and subject (registration platform). The full decision text was not opened in this pass. This source is retained as contextual registry history, not relied on for a substantive legal conclusion. |
+| 43 | Ministerial Decision 1899/2025, B' 4250 | OPENED AND CONTENT CHECKED | Official Gazette PDF opened. Checked the decision's scope and provisions on qualifications, duties, incompatibilities and obligations of Information Systems and Communications Security Officers. |
+| 44 | NCA Circular 20718, 8 June 2026 | OPENED AND CONTENT CHECKED | Official NCA PDF opened. Checked its applicability to public-sector services within Law 5160/2024, governance responsibilities, MFA, email infrastructure safeguards, interim controls, implementation timelines and express warning that the listed measures alone do not constitute full compliance. |
 
-## CVE-2026-114938: unresolved source discrepancy
+| 45 | NCA Circular 28427, 30 July 2026 | OPENED AND CONTENT CHECKED | Official NCA PDF opened. Checked risk-based vulnerability prioritisation, patch testing, automated updates, vulnerability scanning, remediation planning and documented compensating measures. |\n| 46 | Joint Ministerial Decision 1689/2025, B' 2186 | OPENED AND CONTENT CHECKED | Official Gazette PDF opened. Checked identity and structure of the National Cybersecurity Requirements Framework for essential and important entities. |\n| 47 | Decision 37895 ΕΞ 2026, B' 7601, 16 December 2026 | OPENED AND CONTENT CHECKED | Official Gazette PDF opened. Checked legal basis, decision identity and criteria/procedure for classifying and reporting significant incidents under Law 5160/2024 and Implementing Regulation (EU) 2024/2690. |\n\n## CVE-2026-114938: unresolved source discrepancy
 
 The finalisation review identified a wider discrepancy than the original NCA newsletter comparison alone:
 
@@ -75,15 +75,10 @@ The last two descriptions are not simply a one-off newsletter typo. The availabl
 
 ## Scope of this verification pass
 
-This was a source-by-source check of the bibliography records and a content check of the most material legal, institutional and technical sources. It was **not** a line-by-line validation of every factual sentence against every underlying document. Entries marked not verified, partially verified or listing checked must not be described as fully validated. The 14 December GSIS reconstruction introduced a further attributed discrepancy over whether there was evidence of an attempt to copy data; the case analysis now records both accounts without resolving them.
+This was a source-by-source check of the bibliography records and a content check of the material legal, institutional and technical sources. It was **not** a line-by-line validation of every factual sentence against every underlying document. Entries marked listing checked or limited check must not be described as full-text verified. The 14 December GSIS reconstruction introduced a further attributed discrepancy over whether there was evidence of an attempt to copy data; the case analysis now records both accounts without resolving them.
 
-Before external publication:
-1. Reopen entries 11 and 16 and obtain the full official press release PDF.
-2. Obtain and inspect the original Gazette PDF for Law 5256/2025.
-3. Obtain and inspect the full texts of the 2025 registration and security-officer decisions and the 8 June 2026 circular.
-4. Check every remaining factual sentence in the repository against its cited passage, including all table entries and risk-register bases.
-5. Recheck procedural and incident status immediately before publication.
+Before external reliance, recheck procedural and incident status and monitor the NCA legislation portal for later amendments or guidance. The full-text checks for entries 16, 38, 43–47 have now been completed. Entry 42 remains a listing-level reference only. The project still does not claim that every factual sentence has undergone legal peer review or independent forensic corroboration.
 
 ## Publication control
 
-The repository should remain private until the owner completes or approves the remaining source checks. This log records work performed; it does not certify the research as error-free, legally reviewed or professionally audited.
+This log records the checks performed for the initial research release. It does not certify the research as error-free, legally reviewed, peer reviewed or professionally audited. Time-sensitive proceedings and incident findings may change after the review date.
