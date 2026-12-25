@@ -33,8 +33,8 @@ The National Registry of Administrative Procedures (Mitos) describes a mandatory
 
 **CrowdStrike's unnamed Greek victim:** The vendor report describes credential and VPN-related access at an unnamed Greek government entity. This may raise relevant Article 15 control questions if the affected legal entity was in scope. It cannot be attributed to either named Ministry without authoritative confirmation.
 
-## 5. Public-administration sanctions
-Article 26(8) of Law 5160/2024 sets a specific fine range of €20,000 to €500,000 for covered public-administration entities referred to in Article 3(2)(στ), including central-government bodies and first- and second-degree local-government organisations, that are subject to the obligations in Part A. This is distinct from the standard maximum fine ceilings in paragraphs 4 and 5 for other essential and important entities. Under Article 26(2), sanctions require a specifically reasoned decision after the affected party has been called to a hearing. This repository does not identify an imposed fine or predict one.
+## 5. Sanctions
+The statutory fine framework and due-process requirements are set out in the [central regulatory analysis](../../comparative-analysis/regulatory-framework.md). Article 26(8) may be relevant to covered public-administration entities under Article 3(2)(στ), subject to the statutory conditions. No infringement, supervisory finding or fine is established in the sources reviewed.
 
 ## 6. Provisional assessment
 The law provides a clear framework for asking whether central-government entities had adequate governance, risk-management and incident-reporting arrangements. The public statement of containment is relevant but does not reveal the underlying control evidence. No breach, fine, or failure of a particular ministry control is established here.
