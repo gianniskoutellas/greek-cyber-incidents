@@ -43,3 +43,7 @@ The case demonstrates substantial governance and accountability questions around
 
 ### Sources
 See [bibliography](../../references/bibliography.md), particularly PACE Doc. 16470, Resolution 2513 (2023), Reuters, OCCRP/Inside Story and To Vima.
+
+### Detailed institutional analysis
+
+See [Institutional accountability analysis](institutional-accountability.md) for the actor map, legal accountability questions and procedural status.
