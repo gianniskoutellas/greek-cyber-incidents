@@ -62,11 +62,19 @@
 
 37. Euro2day. “Supreme Court: New probe into wiretapping after Dilian testimony.” 11 December 2026. Reports the Supreme Court Prosecutor's assignment of a deputy prosecutor to assess new evidence and whether grounds existed to reopen the archived investigation concerning the National Intelligence Service. https://www.euro2day.gr/en/article/2384418/supreme-court-new-probe-into-wiretapping-after-dil
 
-38. Greece. Law 5256/2025, Government Gazette A' 223, 8 December 2025, Articles 30–31. Article 30 added Article 3(8A) to Law 5160/2024, excluding Higher Education Institutions from Part A. Article 31 corrected provisions in Articles 24 and 26, including Article 26(4). The National Printing Office legislation catalogue confirms the law number, Gazette issue and date. https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2025/20250100223.pdf ; catalogue: https://search.et.gr/el/search-legislation/?legislationCatalogues=1&legislationNumber=5256&selectYear=2025
+38. Greece. Law 5256/2025, Government Gazette A' 223, 8 December 2025, Articles 30–31. Article 30 added Article 3(8A) to Law 5160/2024, excluding Higher Education Institutions from Part A. Article 31 corrected Article 24(9) and Article 26(4) and (9). In particular, it corrected the reference in Article 26(4) from an important entity to a basic entity for the €10 million / 2% maximum fine provision. This is a substantive correction to the statutory wording and is reflected in the current consolidated text. The National Printing Office legislation catalogue confirms the law number, Gazette issue and date. https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2025/20250100223.pdf ; catalogue: https://search.et.gr/el/search-legislation/?legislationCatalogues=1&legislationNumber=5256&selectYear=2025
 
 39. Cyber Security Agency of Singapore. “High-Severity Vulnerability in Java Products.” 18 November 2026. Describes CVE-2026-114938 as affecting the Java Compiler component and cites Oracle's advisory. This description differs from the Base64-decoder account in CERT-EU and the dedicated NCA advisory. https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-166/
 
 40. dormakaba. “Java4Shell OpenJDK Vulnerability,” Security Advisory DKSA-26-19-111, 19 November 2026. Describes CVE-2026-114938 as an out-of-bounds write in the OpenJDK Base64 decoder and documents affected product configurations. https://assets.ctfassets.net/y0dk4vkszqeh/4F51Ey69iW43D6vCG5Y4Qu/2ad71133a86f277a14c6f66ab25016b3/DKSA-26-19-111_Java4Shell_OpenJDK.pdf
+
+41. National Cybersecurity Authority of Greece. “Ελληνική Νομοθεσία για την κυβερνοασφάλεια.” Official legislation portal listing Law 5160/2024 and subsequent implementing instruments, including the 2025 registration and security-officer decisions and the 8 June 2026 public-sector implementation circular. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
+
+42. Greece. Joint Ministerial Decision 1381/2025, Government Gazette B' 463, 10 February 2025. Digital platform for registration of essential and important entities under Article 4 of Law 5160/2024. Listed by the National Cybersecurity Authority on its official legislation portal. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
+
+43. Greece. Joint Ministerial Decision 1899/2025, Government Gazette B' 4250, 5 August 2025. Qualifications, duties, incompatibilities and obligations of Information Systems and Communications Security Officers. Listed by the National Cybersecurity Authority on its official legislation portal. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
+
+44. National Cybersecurity Authority of Greece. Circular 20718, 8 June 2026, “Implementation of cybersecurity measures by public-sector services falling within the scope of Law 5160/2024.” Listed by the Authority on its official legislation portal. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
 
 ## Source-quality and currency notes
 
