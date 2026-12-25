@@ -4,7 +4,7 @@
 
 ## 1. NIS2 and Greek Law 5160/2024
 
-Directive (EU) 2022/2555 (NIS2) is transposed in Greece by **Law 5160/2024, Government Gazette A' 195, 27 November 2024**, as amended. The relevant subsequent amendment for this analysis is **Law 5256/2025, Government Gazette A' 223, 8 December 2025**. The original Law 5160/2024 text is available through the [National Cybersecurity Authority's legislation page](https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/) and the [official Gazette PDF](https://www.adae.gov.gr/images/nomothetiko-plaisio/N.5160-2024.pdf). Law 5256/2025, Articles 30–31, is available in the [Government Gazette PDF](https://www.dsanet.gr/Epikairothta/Nomothesia/20250100223.pdf).
+Directive (EU) 2022/2555 (NIS2) is transposed in Greece by **Law 5160/2024, Government Gazette A' 195, 27 November 2024**, as amended. The relevant subsequent amendment for this analysis is **Law 5256/2025, Government Gazette A' 223, 8 December 2025**. The original Law 5160/2024 text is available through the [National Cybersecurity Authority's legislation page](https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/) and the [official Gazette PDF](https://www.adae.gov.gr/images/nomothetiko-plaisio/N.5160-2024.pdf). Law 5256/2025, Articles 30–31, is available in the [Government Gazette PDF](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2025/20250100223.pdf).
 
 ### Current-law note
 
@@ -90,7 +90,7 @@ NIS2, GDPR, ePrivacy and communications-confidentiality rules have different sco
 ## Primary legal sources
 - [Directive (EU) 2022/2555 (NIS2)](https://eur-lex.europa.eu/eli/dir/2022/2555/oj)
 - [Greek Law 5160/2024, official Gazette PDF](https://www.adae.gov.gr/images/nomothetiko-plaisio/N.5160-2024.pdf)
-- [Law 5256/2025, Articles 30–31, Government Gazette A' 223/2025](https://www.dsanet.gr/Epikairothta/Nomothesia/20250100223.pdf) [38]
+- [Law 5256/2025, Articles 30–31, Government Gazette A' 223/2025](https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2025/20250100223.pdf) [38]
 - [National Cybersecurity Authority: Greek cybersecurity legislation](https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/)
 - [Mitos: registration of essential and important entities under Law 5160/2024](https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%95%CE%B3%CE%B3%CF%81%CE%B1%CF%86%CE%AE_%CE%B2%CE%B1%CF%83%CE%B9%CE%BA%CF%8E%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%83%CE%B7%CE%BC%CE%B1%CE%BD%CF%84%CE%B9%CE%BA%CF%8E%CE%BD_%CE%BF%CE%BD%CF%84%CE%BF%CF%84%CE%AE%CF%84%CF%89%CE%BD_%CF%84%CE%BF%CF%85_%CE%BD._5160%2F2024_%28%CE%91%CE%84_195%29)
 - [GDPR, Regulation (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
