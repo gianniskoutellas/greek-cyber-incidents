@@ -6,6 +6,9 @@
 **Release:** Initial research release, 25 December 2026  
 **Author:** Ioannis Koutellas
 
+## Executive brief
+A concise overview of the research question, case selection, principal findings and limitations is available in the [Executive Research Brief](EXECUTIVE_BRIEF.md). The [source verification log](methodology/source-verification-log.md) records the status of the finalisation checks.
+
 ## Why this research
 This project examines three Greek cases that raise different questions about the relationship between cybersecurity, public institutions and accountability.
 
