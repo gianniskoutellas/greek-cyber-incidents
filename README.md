@@ -35,7 +35,7 @@ This repository examines three distinct Greek cases through cybersecurity govern
 - Official statements, independent reporting, allegations and inferences are distinguished.
 - The CrowdStrike report's Greek victim remains unnamed in the original publication. Media linkage to a named ministry is attributed, not treated as independently established.
 - The National Cybersecurity Authority's 1 December 2026 statement on ministry attack attempts is included alongside independent reporting.
-- The dedicated NCA Java4Shell advisory and CERT-EU describe CVE-2026-114938 as a Base64-decoding vulnerability. A separate NCA newsletter table appears to associate the identifier with an Oracle Java SE / GraalVM Compiler heap-based buffer overflow. The discrepancy is disclosed and not treated as resolved.
+- The dedicated NCA Java4Shell advisory and CERT-EU describe CVE-2026-114938 as a Base64-decoding vulnerability. A separate NCA newsletter table entry for the same identifier lists an Oracle Java SE / GraalVM Compiler heap-based buffer overflow. The discrepancy is disclosed and not treated as resolved.
 - The GSIS Java vulnerability remains an unverified hypothesis in the absence of public technical evidence identifying the affected product, version, exploit path and patch state.
 - Greek Law 5160/2024 is analysed using its actual Greek article numbering, including the central-government scope and public-administration penalty provisions.
 - No cyber incident is treated as automatic proof of a NIS2, GDPR or other legal infringement.
