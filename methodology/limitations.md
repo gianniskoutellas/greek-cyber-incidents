@@ -14,7 +14,7 @@ An independent educational research and portfolio exercise analysing publicly do
 Public reporting may omit technical detail, affected asset inventories, exact timelines, forensic artefacts, internal control records and regulator correspondence. Some sources rely on unnamed officials or parties to ongoing proceedings. The repository therefore distinguishes reported facts from established findings and analytical hypotheses.
 
 ## Security and privacy
-No credentials, personal data, exploit instructions, sensitive network details or non-public information are included. Technical descriptions are intentionally high-level. No unauthorised access or testing was undertaken.
+No non-public personal data, credentials, exploit instructions, sensitive network details or confidential information are included. Identifiable individuals are mentioned only where necessary to summarise public proceedings and are attributed to published sources. Technical descriptions are intentionally high-level. No unauthorised access or testing was undertaken.
 
 ## Updating
 New official statements, judgments, regulator decisions or original technical reports may change the assessment. Each case should be reviewed before external use or reliance.
