@@ -32,7 +32,7 @@ CrowdStrike's account makes credential lifecycle a useful area for analysis. The
 These are general control questions drawn from the vendor's account. They are not findings about either ministry's internal environment.
 
 ### NIS2 relevance
-Greek Law 5160/2024 includes central-government bodies in its scope regardless of size, subject to statutory exclusions. The Ministries are central-government institutions, so the law is relevant to the analysis. The precise system, function, responsible legal entity and any applicable exclusion still need to be established. Article 3(6) contains exclusions for public-administration entities carrying out specified national-security, public-order, defence or law-enforcement activities.
+Greek Law 5160/2024 includes central-government bodies, as defined by Law 4270/2014, within the relevant Annex I or II sectors regardless of size, subject to statutory exclusions and the entity-specific scope test. The Ministries are central-government institutions, so the law is relevant to the analysis. The precise system, function, responsible legal entity and any applicable exclusion still need to be established. Article 3(6) contains exclusions for public-administration entities carrying out specified national-security, public-order, defence or law-enforcement activities.
 
 Articles 14, 15 and 16 concern governance, cybersecurity risk-management measures and significant-incident reporting. Article 26(8) contains a specific fine provision for covered public-administration entities under Article 3(2)(στ), including central-government bodies and local-government organisations. The repository does not conclude that a statutory threshold was met, a duty was breached or an administrative process has been opened.
 
