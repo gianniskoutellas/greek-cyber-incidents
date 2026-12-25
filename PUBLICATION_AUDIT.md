@@ -38,8 +38,8 @@ This checklist is for the repository owner's final review. The project is not ma
 - [ ] Confirm exact legal instruments and national provisions before presenting a definitive legal conclusion.
 
 ### GSIS
-- [ ] Locate the original 18 November advisory if it is publicly available.
-- [ ] Keep the Java theory unconfirmed unless product/version, vulnerability, exploitation and patch state are established by evidence.
+- [ ] Recheck the National Cybersecurity Authority's 18 November 2026 Java4Shell advisory and CERT-EU Advisory 2026-021 (CVE-2026-114938).
+- [ ] Confirm that no public forensic evidence links the GSIS incident to CVE-2026-114938 or identifies an affected GSIS Java version.
 - [ ] Do not state that data was exfiltrated or personal data breached without confirmation.
 - [ ] Distinguish the Authority's statement about its own website from evidence about the affected infrastructure.
 
