@@ -23,7 +23,7 @@
 
 ### 3. What cannot be concluded
 - The three cases are not shown to be part of one coordinated campaign.
-- Public evidence does not establish that the GSIS incident was caused by an unpatched Java vulnerability.
+- Public evidence does not establish that the GSIS incident was caused by an unpatched CVE-2026-114938 deployment. The National Cybersecurity Authority issued the Java4Shell advisory before the incident, media later reported system access and possible ARTEX use, and the Ministry said no personal-data leak had been identified to date while services remained operational. This still does not establish a CVE-specific cause or a CrowdStrike VAPOR PANDA link.
 - The available public statement says the ministry attack attempts were handled and critical systems protected; it does not disclose forensic detail sufficient to independently validate the full scope.
 - CrowdStrike's unnamed Greek victim cannot be identified as the Foreign Ministry solely from media linkage.
 - The available material does not establish that the CrowdStrike intrusion affected the Justice Ministry.
