@@ -13,6 +13,11 @@ This repository examines three distinct Greek cases through cybersecurity govern
 2. [GSIS cyber incident](cases/02-gsis-incident/README.md) — vulnerability management, patch governance and public-sector cyber resilience.
 3. [Ministry-related incidents and CrowdStrike reporting](cases/03-ministry-intrusions/README.md) — official reporting on attempts against two ministries and a separate threat-intelligence report concerning an unnamed Greek government entity.
 
+## Case-study supporting analysis
+- Predatorgate: [institutional accountability](cases/01-predatorgate/institutional-accountability.md)
+- GSIS: [vulnerability management](cases/02-gsis-incident/vulnerability-management.md) and [NIS2 assessment](cases/02-gsis-incident/nis2-assessment.md)
+- Ministries: [identity and access governance](cases/03-ministry-intrusions/identity-access-analysis.md) and [NIS2 assessment](cases/03-ministry-intrusions/nis2-assessment.md)
+
 ## Comparative and regulatory analysis
 - [Comparative findings](comparative-analysis/findings.md)
 - [Regulatory framework and Greek Law 5160/2024](comparative-analysis/regulatory-framework.md)
@@ -21,8 +26,12 @@ This repository examines three distinct Greek cases through cybersecurity govern
 ## Research methodology
 - [Research methodology](methodology/research-methodology.md)
 - [Evidence classification](methodology/evidence-classification.md)
+- [Claim assessment register](methodology/claim-assessment-register.md)
 - [Scope and limitations](methodology/limitations.md)
 - [Source register and bibliography](references/bibliography.md)
+
+## Owner review
+- [Publication audit checklist](PUBLICATION_AUDIT.md). Keep this repository private until the owner review is complete.
 
 ## Key analytical safeguards
 - Evidence labels are applied at claim level.
