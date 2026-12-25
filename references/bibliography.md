@@ -19,37 +19,40 @@
 10. CERT-EU. “High Severity Vulnerability in Java SE and OpenJDK.” Security Advisory 2026-021, 18 November 2026. https://www.cert.europa.eu/publications/security-advisories/2026-021
 11. eKathimerini. “Suspicious activity detected in Greek government information systems.” 4 December 2026. Reports a Ministry of Digital Governance statement confirming suspicious activity affecting information systems under its responsibility. https://www.ekathimerini.com/politics/foreign-policy/1323468/suspicious-activity-detected-in-greek-government-information-systems/
 12. eKathimerini. “Authorities investigate possible data breach after cyberattack on gov’t systems.” 4 December 2026. Reports the investigation and an official's suspicion of a Java-related vulnerability; this does not establish a forensic link to CVE-2026-114938. https://www.ekathimerini.com/news/1323506/authorities-investigate-possible-data-breach-after-cyberattack-on-govt-systems/
-13. eKathimerini. “Cyberattack raises data security fears.” 5 December 2026. Reports the 18 November National Cybersecurity Authority warning in the context of the GSIS incident. https://www.ekathimerini.com/news/1323568/cyberattack-raises-data-security-fears/
-14. eKathimerini. “Cybersecurity authority denies website link to government data breach.” 7 December 2026. Reports the Authority's denial that its informational website provided a route into GSIS systems. https://www.ekathimerini.com/news/1323743/cybersecurity-authority-denies-website-link-to-government-data-breach/
-15. eKathimerini. “What we (don't) know about the cyberattack.” December 2026. A later reconstruction of the public record and official briefings. https://www.ekathimerini.com/in-depth/1324233/what-we-dont-know-about-the-cyberattack/
+13. eKathimerini. “Cybersecurity authority denies website link to government data breach.” 7 December 2026. Reports the Authority's denial that its informational website provided a route into GSIS systems. https://www.ekathimerini.com/news/1323743/cybersecurity-authority-denies-website-link-to-government-data-breach/
+14. eKathimerini. “AI tools used in attack on state systems.” 8 December 2026. Reports indications of access to at least one GSIS system segment, attempted access elsewhere and possible use of ARTEX, attributed to a source familiar with the incident. https://www.ekathimerini.com/politics/foreign-policy/1323763/
+15. Euro2day. “Papastergiou on cyberattack at General Secretariat for Information Systems: Services were not disrupted.” 8 December 2026. Reports the Minister's statement that services were not taken offline and no data breach had been identified at that point. https://www.euro2day.gr/en/article/2383811/papastergiou-on-cyberattack-at-general-secretariat
+16. Ministry of Digital Governance and Artificial Intelligence. “Δημήτρης Παπαστεργίου: Ενισχύουμε την κυβερνοασφάλεια του Δημοσίου με παρεμβάσεις και επενδύσεις 320 εκατ. ευρώ – Υποχρεωτική αλλαγή κωδικών TAXISnet ανά εξάμηνο.” Official press release, 10 December 2026. States that no personal-data leak had been identified to date, services remained operational and external attempts were continuing while the investigation proceeded. https://www.gsis.gr/sites/default/files/2026-12/101226_%CE%A3%CE%A5%CE%9D%CE%95%CE%9D%CE%A4%CE%95%CE%A5%CE%9E%CE%97%20%CE%A4%CE%A5%CE%A0%CE%9F%CE%A5_%CE%9A%CE%A5%CE%92%CE%95%CE%A1%CE%9D%CE%9F%CE%91%CE%A6%CE%91%CE%9B%CE%95%CE%99%CE%91_VF.pdf
+17. Euro2day. “Cyberattack on GSIS: Fears of further attacks and checks for possible data leak.” 10 December 2026. Reports further access attempts were under review and that digital-forensic analysis was continuing. https://www.euro2day.gr/en/article/2384136/cyberattack-on-gsis-fears-of-further-attacks-and-c
+18. eKathimerini. “What we (don't) know about the cyberattack.” December 2026. A later reconstruction of the public record and official briefings. https://www.ekathimerini.com/in-depth/1324233/what-we-dont-know-about-the-cyberattack/
 
 ## C. Ministry-related incidents and CrowdStrike reporting
 
-16. National Cybersecurity Authority of Greece. “ΕΑΚ – Οι αυτοματοποιημένες κυβερνοεπιθέσεις με χρήση Τεχνητής Νοημοσύνης επαναπροσδιορίζουν τις άμυνες.” Official statement, 1 December 2026. States that attempts against the Ministries of Foreign Affairs and Justice were addressed, critical systems were protected and effects did not spread to other networks or infrastructure. https://cyber.gov.gr/eak-oi-aytomatopoiimenes-kyvernoepitheseis-me-chrisi-technitis-noimosynis-epanaprosdiorizoyn-tis-amynes/
-17. Reuters. “Greek agency says Chinese group may be behind cyberattack on government ministries.” 1 December 2026. Reports the National Cybersecurity Authority chief's qualified assessment; “may” is not a definitive attribution. https://www.reuters.com/legal/litigation/greek-agency-says-chinese-group-may-be-behind-cyberattack-government-ministries-2026-12-01/
-18. CrowdStrike. “VAPOR PANDA Uses AI-Driven ARTEX to Grow Global Espionage Campaign.” 29 October 2026. Original threat-intelligence report. Describes an intrusion at an unnamed Greek government entity; does not name a ministry. https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/
-19. Proto Thema English. “Chinese hacking group Vapor Panda behind cyberattack on Greek Foreign Ministry, report reveals.” 1 December 2026. Secondary reporting linking the CrowdStrike case to the Foreign Ministry; this identification is not made by CrowdStrike. https://en.protothema.gr/2026/12/01/chinese-hacking-group-vapor-panda-behind-cyberattack-on-greek-foreign-ministry-report-reveals/
-20. Proto Thema English. “Cyberattack on Greek ministries: What Chinese hackers may have been looking for and how they gained access.” 2 December 2026. Secondary reporting. https://en.protothema.gr/2026/12/02/cyberattack-on-greek-ministries-what-chinese-hackers-may-have-been-looking-for-and-how-they-gained-access/
+19. National Cybersecurity Authority of Greece. “ΕΑΚ – Οι αυτοματοποιημένες κυβερνοεπιθέσεις με χρήση Τεχνητής Νοημοσύνης επαναπροσδιορίζουν τις άμυνες.” Official statement, 1 December 2026. States that attempts against the Ministries of Foreign Affairs and Justice were addressed, critical systems were protected and effects did not spread to other networks or infrastructure. https://cyber.gov.gr/eak-oi-aytomatopoiimenes-kyvernoepitheseis-me-chrisi-technitis-noimosynis-epanaprosdiorizoyn-tis-amynes/
+20. Reuters. “Greek agency says Chinese group may be behind cyberattack on government ministries.” 1 December 2026. Reports the National Cybersecurity Authority chief's qualified assessment; “may” is not a definitive attribution. https://www.reuters.com/legal/litigation/greek-agency-says-chinese-group-may-be-behind-cyberattack-government-ministries-2026-12-01/
+21. CrowdStrike. “VAPOR PANDA Uses AI-Driven ARTEX to Grow Global Espionage Campaign.” 29 October 2026. Original threat-intelligence report. Describes an intrusion at an unnamed Greek government entity; does not name a ministry. https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/
+22. Proto Thema English. “Chinese hacking group Vapor Panda behind cyberattack on Greek Foreign Ministry, report reveals.” 1 December 2026. Secondary reporting linking the CrowdStrike case to the Foreign Ministry; this identification is not made by CrowdStrike. https://en.protothema.gr/2026/12/01/chinese-hacking-group-vapor-panda-behind-cyberattack-on-greek-foreign-ministry-report-reveals/
+23. Proto Thema English. “Cyberattack on Greek ministries: What Chinese hackers may have been looking for and how they gained access.” 2 December 2026. Secondary reporting. https://en.protothema.gr/2026/12/02/cyberattack-on-greek-ministries-what-chinese-hackers-may-have-been-looking-for-and-how-they-gained-access/
 
 ## D. EU and international legal instruments
 
-21. Directive (EU) 2022/2555 (NIS2). Official text, EUR-Lex. https://eur-lex.europa.eu/eli/dir/2022/2555/oj
-22. Regulation (EU) 2016/679 (General Data Protection Regulation). Official text, EUR-Lex. https://eur-lex.europa.eu/eli/reg/2016/679/oj
-23. Directive 2002/58/EC (ePrivacy Directive). Official text, EUR-Lex. https://eur-lex.europa.eu/eli/dir/2002/58/oj
-24. Directive (EU) 2016/680 (Law Enforcement Directive). Official text, EUR-Lex. https://eur-lex.europa.eu/eli/dir/2016/680/oj
-25. Charter of Fundamental Rights of the European Union. Official text, EUR-Lex. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12012P/TXT
-26. European Convention on Human Rights. Council of Europe. https://www.echr.coe.int/european-convention-on-human-rights
+24. Directive (EU) 2022/2555 (NIS2). Official text, EUR-Lex. https://eur-lex.europa.eu/eli/dir/2022/2555/oj
+25. Regulation (EU) 2016/679 (General Data Protection Regulation). Official text, EUR-Lex. https://eur-lex.europa.eu/eli/reg/2016/679/oj
+26. Directive 2002/58/EC (ePrivacy Directive). Official text, EUR-Lex. https://eur-lex.europa.eu/eli/dir/2002/58/oj
+27. Directive (EU) 2016/680 (Law Enforcement Directive). Official text, EUR-Lex. https://eur-lex.europa.eu/eli/dir/2016/680/oj
+28. Charter of Fundamental Rights of the European Union. Official text, EUR-Lex. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12012P/TXT
+29. European Convention on Human Rights. Council of Europe. https://www.echr.coe.int/european-convention-on-human-rights
 
 ## E. Greek legal and institutional sources
 
-27. Greece. Law 5160/2024, Government Gazette A' 195, 27 November 2024. Official Gazette PDF hosted by the Hellenic Data Protection Authority: https://www.adae.gov.gr/images/nomothetiko-plaisio/N.5160-2024.pdf
-28. National Cybersecurity Authority. “Οδηγία NIS2” and Greek cybersecurity legislation portal. https://cyber.gov.gr/odigia-nis2/ and https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
-29. National Registry of Administrative Procedures (Mitos). “Εγγραφή βασικών και σημαντικών οντοτήτων του ν. 5160/2024 (Α' 195).” Registry process includes central-government entities. https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%95%CE%B3%CE%B3%CF%81%CE%B1%CF%86%CE%AE_%CE%B2%CE%B1%CF%83%CE%B9%CE%BA%CF%8E%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%83%CE%B7%CE%BC%CE%B1%CE%BD%CF%84%CE%B9%CE%BA%CF%8E%CE%BD_%CE%BF%CE%BD%CF%84%CE%BF%CF%84%CE%AE%CF%84%CF%89%CE%BD_%CF%84%CE%BF%CF%85_%CE%BD._5160%2F2024_%28%CE%91%CE%84_195%29
+30. Greece. Law 5160/2024, Government Gazette A' 195, 27 November 2024. Official Gazette PDF hosted by the Hellenic Data Protection Authority: https://www.adae.gov.gr/images/nomothetiko-plaisio/N.5160-2024.pdf
+31. National Cybersecurity Authority. “Οδηγία NIS2” and Greek cybersecurity legislation portal. https://cyber.gov.gr/odigia-nis2/ and https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
+32. National Registry of Administrative Procedures (Mitos). “Εγγραφή βασικών και σημαντικών οντοτήτων του ν. 5160/2024 (Α' 195).” Registry process includes central-government entities. https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%95%CE%B3%CE%B3%CF%81%CE%B1%CF%86%CE%AE_%CE%B2%CE%B1%CF%83%CE%B9%CE%BA%CF%8E%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%83%CE%B7%CE%BC%CE%B1%CE%BD%CF%84%CE%B9%CE%BA%CF%8E%CE%BD_%CE%BF%CE%BD%CF%84%CE%BF%CF%84%CE%AE%CF%84%CF%89%CE%BD_%CF%84%CE%BF%CF%85_%CE%BD._5160%2F2024_%28%CE%91%CE%84_195%29
 
 ## F. Standards and control references
 
-30. ISO. ISO/IEC 27001:2022, Information security management systems — Requirements. https://www.iso.org/standard/27001
-31. NIST. SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations. https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+33. ISO. ISO/IEC 27001:2022, Information security management systems — Requirements. https://www.iso.org/standard/27001
+34. NIST. SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations. https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 
 ## Source-quality and currency notes
 
@@ -58,5 +61,7 @@
 - To Vima reported on 23 December that Dilian sought a new date with Supreme Court prosecutors and that the appeal trial was adjourned until 12 January 2027. This is the latest procedural status located for this release.
 - The National Cybersecurity Authority's 1 December statement and Reuters' reporting concern the Ministry of Foreign Affairs and Ministry of Justice attack attempts. The Authority says these were contained and critical systems protected.
 - CrowdStrike's 29 October report anonymises the Greek government victim. Linking it to a named ministry comes from secondary reporting and remains unconfirmed by the original report.
+- The 8 December GSIS report's ARTEX reference is attributed to a source familiar with the incident. It does not establish that the GSIS incident and CrowdStrike's separate VAPOR PANDA case were the same operation or had the same operator.
 - The National Cybersecurity Authority's Java4Shell advisory establishes that CVE-2026-114938 was publicly warned about on 18 November. It does not establish that GSIS used an affected version or that the CVE was exploited in the incident.
+- The Ministry's 10 December statement is a dated status update. “No personal-data leak identified to date” is not a final forensic finding that no data of any kind was accessed or exfiltrated.
 - Source links are not a substitute for checking the complete document. Publication dates, corrections and later court/authority developments should be checked again before external reliance.
