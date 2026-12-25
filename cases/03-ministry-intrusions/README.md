@@ -49,3 +49,8 @@ The public statement by the National Cybersecurity Authority is relevant evidenc
 
 ### Sources
 See [bibliography](../../references/bibliography.md), particularly the National Cybersecurity Authority statement of 1 December, Reuters and CrowdStrike's original report.
+
+### Supporting assessments
+
+- [Identity and access governance analysis](identity-access-analysis.md)
+- [NIS2 / Law 5160/2024 applicability assessment](nis2-assessment.md)
