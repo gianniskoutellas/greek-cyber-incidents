@@ -1,46 +1,95 @@
 # Regulatory framework and applicability
 
-This document identifies potentially relevant instruments. It does not assert that every instrument applies to every case or that an infringement occurred.
+**Purpose:** identify the legal tests and control benchmarks relevant to the three cases. This is an educational screening analysis, not legal advice or a finding of infringement.
 
-## NIS2 — Directive (EU) 2022/2555
-NIS2 establishes cybersecurity risk-management and incident-reporting duties for entities within its scope. Relevant provisions include:
-- Article 20: management body responsibility and training.
-- Article 21: cybersecurity risk-management measures, including incident handling, business continuity, supply-chain security, vulnerability handling, access control and asset management.
-- Article 23: significant-incident reporting.
-- Articles 32–34: supervision, enforcement and administrative fines.
+## 1. NIS2 and Greek Law 5160/2024
 
-The Greek transposition is Law 5160/2024. The exact Greek provisions, entity classification and any special public-administration treatment must be checked against the consolidated official Greek text before a case-specific legal conclusion.
+Directive (EU) 2022/2555 (NIS2) is transposed in Greece by **Law 5160/2024, Government Gazette A' 195, 27 November 2024**. The official Greek text is available through the [National Cybersecurity Authority's legislation page](https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/) and the [official Gazette PDF](https://www.adae.gov.gr/images/nomothetiko-plaisio/N.5160-2024.pdf).
 
-**Applicability test:** identify the legal entity, sector, size or special designation, relevant service and applicable national designation. Do not infer NIS2 coverage merely because an incident affected a public-sector IT system.
+### Relevant Greek provisions
 
-## GDPR — Regulation (EU) 2016/679
-Potentially relevant where personal data is processed within the GDPR's scope. Relevant provisions include:
+| Greek Law 5160/2024 | Subject | Analytical relevance |
+|---|---|---|
+| Article 3 | Scope | Determines whether a public or private entity is covered and identifies exclusions. |
+| Article 4 | Essential and important entities | Classifies entities within scope. Central-government entities are included in Article 4(1)(d), by reference to Article 3(2)(f)(aa). |
+| Article 14 | Governance | Management approval, oversight and cybersecurity training duties for essential and important entities. |
+| Article 15 | Cybersecurity risk-management measures | Appropriate and proportionate technical, operational and organisational measures. |
+| Article 16 | Incident reporting | Reporting of significant incidents and related notifications. |
+| Articles 24–25 | Supervision and enforcement | Different supervisory and enforcement measures for essential and important entities. |
+| Article 26 | Administrative fines and sanctions | General penalty framework, including a distinct public-administration provision in paragraph 8. |
+| Article 27 | Personal-data breach coordination | Coordination between the National Cybersecurity Authority and the Hellenic Data Protection Authority where a NIS2 breach may also involve a GDPR personal-data breach. |
+
+### Public-administration scope is a specific legal question
+
+Article 3(2)(f)(aa) of Law 5160/2024 includes **central-government bodies**, as defined by reference to Law 4270/2014, regardless of size. Article 4(1)(d) classifies the entities referred to in that provision as essential entities. The National Registry procedure published on the Greek Government's Mitos portal also expressly includes central-government bodies in the registration process.
+
+Article 3(6), however, excludes public-administration entities carrying out activities in national security, public order, defence or law enforcement, including specified criminal-law activities. Article 30(2)(b) also provides for the possibility of specified exemptions by joint ministerial decision. The precise entity, function and any applicable exemption must therefore be checked. The existence of a cyber incident does not itself settle this scope analysis.
+
+For the Ministries of Foreign Affairs and Justice, their status as central-government bodies makes NIS2 a relevant legal framework to examine. This repository does **not** claim to have established their precise registration, system-level scope, any applicable exclusion or formal supervisory designation. Those matters require authoritative entity-level evidence.
+
+### Risk-management and reporting duties
+
+Article 14 concerns governance by management bodies. Article 15 requires appropriate and proportionate risk-management measures. Article 16 requires essential and important entities to report significant incidents to the competent CSIRT in accordance with statutory criteria and timelines. A reported incident does not prove that the incident met the statutory significance threshold or that a reporting duty was breached.
+
+The NIS2 measures provide a suitable framework for examining vulnerability management, incident handling, business continuity, supply-chain security, access control, asset management and cryptography. The corresponding analysis should identify the exact control, evidence of operation and responsible entity rather than infer a failure from the incident alone.
+
+### Public-administration fines and due process
+
+Article 26(8) of Law 5160/2024 provides a specific administrative-fine range of **€20,000 to €500,000** for entities referred to in Article 3(2)(f) that are subject to the obligations in Part A. This is distinct from the general NIS2 fine ceilings applicable to other essential and important entities under Article 26(4) and (5).
+
+Article 26(2) requires a specifically reasoned decision by the Governor of the National Cybersecurity Authority after the affected party has been called to a hearing. Article 26(3) provides for notification, publication and judicial challenge. The statutory range is not a prediction that a fine will be imposed. A penalty requires an established infringement, correct entity and legal classification, competent procedure and an individual assessment.
+
+Article 27 coordinates cases where a NIS2 obligation breach may also entail a personal-data breach. Article 27(2) prevents a second NIS2 administrative fine for the same conduct where the GDPR supervisory authority has imposed a GDPR fine, while preserving specified enforcement measures.
+
+**Analytical rule:** do not apply the €10 million / 2% or €7 million / 1.4% ceilings to a Greek ministry without first examining the special public-administration provision and all scope qualifications.
+
+## 2. GDPR — Regulation (EU) 2016/679
+
+Potentially relevant where personal data is processed within the GDPR's material and territorial scope. Key provisions include:
 - Article 5: processing principles.
-- Articles 24 and 25: controller responsibility and data protection by design/default.
+- Articles 24 and 25: controller responsibility and data protection by design and default.
 - Article 32: security of processing.
 - Articles 33 and 34: personal-data breach notification and communication.
 - Articles 82 and 83: compensation and administrative fines.
 
-A security incident is not automatically a personal-data breach or GDPR infringement. Establish whether personal data was compromised, the role of the controller/processor, the processing context and the applicable legal regime. Processing by competent authorities for law-enforcement purposes may be governed by Directive (EU) 2016/680 and national implementing law rather than GDPR.
+A cybersecurity incident is not automatically a personal-data breach or GDPR infringement. Establish whether personal data was compromised, the relevant controller/processor, the processing context and the applicable legal regime. Processing by competent authorities for law-enforcement purposes may instead fall under Directive (EU) 2016/680 and national implementing law.
 
-## ePrivacy and communications confidentiality
-The ePrivacy Directive (2002/58/EC), as amended, and Greek laws protecting communications confidentiality may be relevant to interception, terminal equipment and communications data. The specific actor, conduct and national legal basis must be examined.
+## 3. ePrivacy and communications confidentiality
 
-## Fundamental rights
-- EU Charter of Fundamental Rights: Articles 7 and 8 (private life and personal data); Article 47 (effective remedy and fair trial).
+Directive 2002/58/EC (ePrivacy), as amended, and Greek laws protecting communications confidentiality may be relevant to interception, terminal equipment and communications data. The specific actor, conduct, purpose and national legal basis must be examined. These are particularly relevant to the Predatorgate case, not a generic basis for treating every government cyber incident as an ePrivacy infringement.
+
+## 4. Fundamental rights
+
+- EU Charter of Fundamental Rights: Articles 7 and 8 (private life and personal data) and Article 47 (effective remedy and fair trial).
 - European Convention on Human Rights: Article 8 (private and family life) and Article 13 (effective remedy), as applicable.
 
-## ISO/IEC 27001 and NIST SP 800-53
-These are standards/frameworks, not legislation imposing automatic legal liability. They can support structured control analysis:
-- ISO/IEC 27001:2022: information-security management system requirements and Annex A controls.
-- NIST SP 800-53 Rev. 5: security and privacy control catalogue, useful for mapping identity, access, vulnerability and incident-management themes.
+## 5. Standards and control frameworks
 
-## Case mapping
-| Case | Primary analytical lens | Potentially relevant frameworks |
+ISO/IEC 27001:2022 and NIST SP 800-53 Rev. 5 are standards/frameworks, not legislation imposing automatic legal liability. They can support control-oriented analysis:
+- **ISO/IEC 27001:2022:** information-security management-system requirements and Annex A controls.
+- **NIST SP 800-53 Rev. 5:** security and privacy control catalogue, useful for identity, access, vulnerability and incident-management themes.
+
+Use them as analytical benchmarks. Do not describe a control as a legal requirement unless the applicable legal instrument or binding national framework makes it one.
+
+## 6. Case mapping
+
+| Case | Primary analytical lens | Potentially relevant framework |
 |---|---|---|
-| Predatorgate | Surveillance, privacy, lawful authority and oversight | GDPR where applicable; ePrivacy; Greek communications-confidentiality law; EU Charter; ECHR |
-| GSIS | Vulnerability management, incident handling and public-service resilience | NIS2 / Law 5160/2024 if entity in scope; GDPR if personal data affected; ISO 27001 as benchmark |
-| Ministry-related intrusions | Identity, credential lifecycle, incident handling and access control | NIS2 / Law 5160/2024 if entities in scope; GDPR if personal data affected; NIST SP 800-53 and ISO 27001 as benchmarks |
+| Predatorgate | Surveillance, privacy, lawful authority and oversight | EU Charter; ECHR; GDPR where applicable; ePrivacy; Greek communications-confidentiality law; Law Enforcement Directive where applicable |
+| GSIS | Vulnerability management, incident handling and public-service resilience | Law 5160/2024 if the responsible entity and activity fall within scope; GDPR if personal data was affected; ISO 27001 as a benchmark |
+| Ministry-related intrusions | Identity, credential lifecycle, incident handling and access control | Law 5160/2024, including central-government provisions and exclusions; GDPR if personal data was affected; NIST SP 800-53 and ISO 27001 as benchmarks |
 
-## Sanctions discipline
-NIS2 and GDPR have distinct applicability tests, authorities, procedures and sanction regimes. Maximum statutory fines are not predictions of an actual penalty. No fine should be estimated without establishing the responsible entity, applicable provision, evidence, competent authority and procedural posture.
+## 7. Enforcement discipline
+
+NIS2, GDPR, ePrivacy and communications-confidentiality rules have different scopes, authorities, procedures and remedies. Maximum statutory fines are not estimates of likely penalties. No infringement or fine is concluded in this repository. Before making a case-specific legal conclusion, establish the responsible entity, relevant service/system, scope and exclusions, exact duty, evidence, competent authority and procedural status.
+
+## Primary legal sources
+- [Directive (EU) 2022/2555 (NIS2)](https://eur-lex.europa.eu/eli/dir/2022/2555/oj)
+- [Greek Law 5160/2024, official Gazette PDF](https://www.adae.gov.gr/images/nomothetiko-plaisio/N.5160-2024.pdf)
+- [National Cybersecurity Authority: Greek cybersecurity legislation](https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/)
+- [Mitos: registration of essential and important entities under Law 5160/2024](https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%95%CE%B3%CE%B3%CF%81%CE%B1%CF%86%CE%AE_%CE%B2%CE%B1%CF%83%CE%B9%CE%BA%CF%8E%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%83%CE%B7%CE%BC%CE%B1%CE%BD%CF%84%CE%B9%CE%BA%CF%8E%CE%BD_%CE%BF%CE%BD%CF%84%CE%BF%CF%84%CE%AE%CF%84%CF%89%CE%BD_%CF%84%CE%BF%CF%85_%CE%BD._5160%2F2024_%28%CE%91%CE%84_195%29)
+- [GDPR, Regulation (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [Law Enforcement Directive, Directive (EU) 2016/680](https://eur-lex.europa.eu/eli/dir/2016/680/oj)
+- [ePrivacy Directive 2002/58/EC](https://eur-lex.europa.eu/eli/dir/2002/58/oj)
+- [ISO/IEC 27001:2022](https://www.iso.org/standard/27001)
+- [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
