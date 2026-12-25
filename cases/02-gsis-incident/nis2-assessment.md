@@ -14,7 +14,7 @@ The fact that a government system was affected does not alone identify the respo
 |---|---|---|---|
 | Article 14 | Governance by management bodies of essential/important entities | Were risk measures approved and implementation overseen? | Not publicly established. |
 | Article 15 | Cybersecurity risk-management measures | Were appropriate and proportionate technical, operational and organisational measures in place? | Not publicly established. |
-| Article 16 | Reporting of significant incidents | Did the incident meet statutory significance criteria and were reporting obligations triggered and fulfilled? | Public reporting says investigation occurred; actual reporting records and threshold assessment are unavailable. |
+| Article 16 | Reporting of significant incidents | Did the incident meet statutory significance criteria and were reporting obligations triggered and fulfilled? | The Ministry reported continued investigation and external attempts. Actual CSIRT reporting records and the statutory threshold assessment are unavailable. |
 | Article 24 or 25 | Supervision/enforcement based on entity type | Has the competent authority opened a supervisory process or made findings? | No relevant public finding identified in this research pass. |
 | Article 26 | Administrative fines and sanctions | Has an infringement been established through the required procedure? | No NIS2 fine identified in the sources reviewed. |
 | Article 27 | Personal-data breach coordination | Did a NIS2 duty breach also involve a GDPR personal-data breach requiring authority coordination? | No confirmed personal-data breach identified in the sources reviewed. |
@@ -25,13 +25,13 @@ Article 15 may be relevant to vulnerability handling and risk management if the 
 The public sources do not identify the Java product/version, CVE, exploit route, vendor-fix availability or the system's actual patch state. No Article 15 breach can be concluded from the available material.
 
 ## 5. Incident reporting
-Article 16 applies to significant incidents as defined by the law and sets reporting obligations for covered entities. Public reporting of a serious incident is not enough to determine whether the statutory threshold was met or whether the entity complied with the applicable reporting timeline. Those questions require the entity's incident classification and CSIRT notification record.
+Article 16 applies to significant incidents as defined by the law and sets reporting obligations for covered entities. Public reporting of a serious incident is not enough to determine whether the statutory threshold was met or whether the entity complied with the applicable reporting timeline. The Minister said on 8 December that services had not been taken offline and no data breach had been identified at that point. On 10 December the Ministry said no personal-data leak had been identified to date, while external attempts continued and analysis remained ongoing. Those statements are relevant but do not alone determine whether the incident met the NIS2 significance criteria. The entity's incident classification and CSIRT notification record are not public in the sources reviewed.
 
 ## 6. Sanctions
 The applicable penalty cannot be estimated from the fact of an incident. It depends on entity scope and classification, exact legal duty, evidence of breach and due process. Article 26 contains specific provisions for central-government entities under Article 3(2)(f), including paragraph 8, which sets a €20,000 to €500,000 range for covered entities. This should not be confused with the general maximum ceilings for other essential or important entities. No fine is predicted or alleged here.
 
 ## 7. Provisional conclusion
-Law 5160/2024 provides a relevant framework for reviewing the GSIS incident if the responsible entity and activity fall within scope. The available public record supports questions about vulnerability management, incident handling and reporting. It does not establish an unpatched Java vulnerability, a control failure, a breach of Article 15 or 16, a personal-data breach or an enforcement outcome.
+Law 5160/2024 provides a relevant framework for reviewing the GSIS incident if the responsible entity and activity fall within scope. The available public record supports questions about vulnerability management, incident handling and reporting. It does not establish an unpatched Java4Shell deployment, a CVE-specific exploit, a control failure, a breach of Article 15 or 16, a personal-data breach or an enforcement outcome.
 
 ## Sources
 See [bibliography](../../references/bibliography.md) and [Regulatory framework](../../comparative-analysis/regulatory-framework.md).
