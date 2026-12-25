@@ -33,9 +33,9 @@ This is a thematic mapping, not a formal statement of conformity. The relevant c
 
 ## 5. Greek public-sector implementation context
 
-NCA Circular 20718/8 June 2026 sets priority cybersecurity measures for public-sector services within the scope of Law 5160/2024. It calls for MFA on internet-accessible user accounts, administrative accounts and supplier/service-provider accounts with infrastructure access. It also sets implementation timelines for MFA and other measures and identifies the Ministries of Foreign Affairs and Justice among the addressees [44].
+NCA Circular 20718/8 June 2026 sets priority cybersecurity measures for public-sector services within the scope of Law 5160/2024. It calls for MFA on all accounts within scope, with implementation deadlines of 90 days for administrative and supplier accounts and 180 days for other covered accounts. It also addresses registration, email infrastructure and interim technical safeguards. The circular's addressee list includes the Ministries of Foreign Affairs and Justice [44].
 
-This provides relevant national implementation context for the IAM themes discussed above. The circular's addressee list does not prove that either Ministry was within scope for every activity or system, nor does it establish whether the measures were implemented. The circular itself states that the listed priority actions do not amount to full compliance with the law and the National Cybersecurity Requirements Framework.
+This provides relevant national implementation context for the IAM themes discussed above. Separately, NCA Circular 28427/30 July 2026 on vulnerability management was addressed to security officers of essential entities and included both the Ministries of Foreign Affairs and Justice in its distribution list. It calls for risk-based patch prioritisation, testing, vulnerability scans and documented compensating measures where remediation is delayed [45]. The circular's addressee lists do not prove that every ministry system or function was within scope, nor do they establish whether the measures were implemented. The circular itself states that the listed priority actions do not amount to full compliance with the law and the National Cybersecurity Requirements Framework.
 
 ## 6. Assessment
 If the report accurately describes authentication material remaining usable after a long period and being used to obtain privileged access, it raises significant questions about credential lifecycle, privileged identity and secret-management governance.
@@ -52,4 +52,4 @@ That remains a conditional assessment. The public evidence is a vendor report ab
 - Incident-response and remediation records.
 
 ## 8. Sources
-CrowdStrike's original report and the NCA's public-sector implementation circular are listed in the [bibliography](../../references/bibliography.md), entries 21 and 44. Reporting about the ministry attempts is documented separately in the [case overview](README.md).
+CrowdStrike's original report and the NCA's public-sector implementation circular are listed in the [bibliography](../../references/bibliography.md), entries 21, 44 and 45. Reporting about the ministry attempts is documented separately in the [case overview](README.md).
