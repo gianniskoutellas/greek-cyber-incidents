@@ -1,0 +1,37 @@
+# GSIS incident — NIS2 / Law 5160/2024 applicability assessment
+
+## 1. Purpose and caution
+This is a preliminary applicability screen. The public material reviewed does not identify every affected legal entity, system owner, service or formal NIS2 designation. It therefore does not conclude that a particular NIS2 duty was breached.
+
+## 2. Scope analysis
+Law 5160/2024 transposes NIS2 in Greece. Article 3 sets the scope; Article 4 distinguishes essential and important entities. The legal entity responsible for the affected GSIS service and infrastructure must be identified before assigning an entity classification. Where the entity is a central-government body, Article 3(2)(f)(aa) and Article 4(1)(d) are particularly relevant, subject to statutory exclusions and any applicable exemption.
+
+The fact that a government system was affected does not alone identify the responsible legal person or settle whether a particular activity or system falls within the law.
+
+## 3. Relevant obligations and evidence tests
+
+| Provision | Legal subject | Evidence question for this incident | Current public evidence |
+|---|---|---|---|
+| Article 14 | Governance by management bodies of essential/important entities | Were risk measures approved and implementation overseen? | Not publicly established. |
+| Article 15 | Cybersecurity risk-management measures | Were appropriate and proportionate technical, operational and organisational measures in place? | Not publicly established. |
+| Article 16 | Reporting of significant incidents | Did the incident meet statutory significance criteria and were reporting obligations triggered and fulfilled? | Public reporting says investigation occurred; actual reporting records and threshold assessment are unavailable. |
+| Article 24 or 25 | Supervision/enforcement based on entity type | Has the competent authority opened a supervisory process or made findings? | No relevant public finding identified in this research pass. |
+| Article 26 | Administrative fines and sanctions | Has an infringement been established through the required procedure? | No NIS2 fine identified in the sources reviewed. |
+| Article 27 | Personal-data breach coordination | Did a NIS2 duty breach also involve a GDPR personal-data breach requiring authority coordination? | No confirmed personal-data breach identified in the sources reviewed. |
+
+## 4. Specific issue: reported Java hypothesis
+Article 15 may be relevant to vulnerability handling and risk management if the responsible entity and service fall within scope. The legal question is not simply whether a vulnerability existed. It is whether the entity had an applicable duty, what risk was reasonably identifiable, what measures were proportionate, what was implemented and whether a failure can be evidenced.
+
+The public sources do not identify the Java product/version, CVE, exploit route, vendor-fix availability or the system's actual patch state. No Article 15 breach can be concluded from the available material.
+
+## 5. Incident reporting
+Article 16 applies to significant incidents as defined by the law and sets reporting obligations for covered entities. Public reporting of a serious incident is not enough to determine whether the statutory threshold was met or whether the entity complied with the applicable reporting timeline. Those questions require the entity's incident classification and CSIRT notification record.
+
+## 6. Sanctions
+The applicable penalty cannot be estimated from the fact of an incident. It depends on entity scope and classification, exact legal duty, evidence of breach and due process. Article 26 contains specific provisions for central-government entities under Article 3(2)(f), including paragraph 8, which sets a €20,000 to €500,000 range for covered entities. This should not be confused with the general maximum ceilings for other essential or important entities. No fine is predicted or alleged here.
+
+## 7. Provisional conclusion
+Law 5160/2024 provides a relevant framework for reviewing the GSIS incident if the responsible entity and activity fall within scope. The available public record supports questions about vulnerability management, incident handling and reporting. It does not establish an unpatched Java vulnerability, a control failure, a breach of Article 15 or 16, a personal-data breach or an enforcement outcome.
+
+## Sources
+See [bibliography](../../references/bibliography.md) and [Regulatory framework](../../comparative-analysis/regulatory-framework.md).
