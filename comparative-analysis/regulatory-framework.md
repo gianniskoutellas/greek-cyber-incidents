@@ -4,7 +4,11 @@
 
 ## 1. NIS2 and Greek Law 5160/2024
 
-Directive (EU) 2022/2555 (NIS2) is transposed in Greece by **Law 5160/2024, Government Gazette A' 195, 27 November 2024**. The official Greek text is available through the [National Cybersecurity Authority's legislation page](https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/) and the [official Gazette PDF](https://www.adae.gov.gr/images/nomothetiko-plaisio/N.5160-2024.pdf).
+Directive (EU) 2022/2555 (NIS2) is transposed in Greece by **Law 5160/2024, Government Gazette A' 195, 27 November 2024**, as amended. The relevant subsequent amendment for this analysis is **Law 5256/2025, Government Gazette A' 223, 8 December 2025**. The original Law 5160/2024 text is available through the [National Cybersecurity Authority's legislation page](https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/) and the [official Gazette PDF](https://www.adae.gov.gr/images/nomothetiko-plaisio/N.5160-2024.pdf). Law 5256/2025, Articles 30–31, is available in the [Government Gazette PDF](https://www.dsanet.gr/Epikairothta/Nomothesia/20250100223.pdf).
+
+### Current-law note
+
+Law 5256/2025, Article 30, added Article 3(8A) to Law 5160/2024, excluding Higher Education Institutions from Part A's scope. Article 31 corrected provisions in Articles 24 and 26, including the reference in Article 26(4) to essential rather than important entities. These amendments are relevant when using the consolidated law. The Higher Education Institution exclusion does not apply to the two Ministries examined here, but it should not be omitted from a general description of the current statutory scope. The analysis below uses the Greek lettering of the relevant subparagraphs.
 
 ### Relevant Greek provisions
 
