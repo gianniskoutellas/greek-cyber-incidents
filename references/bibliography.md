@@ -1,6 +1,6 @@
 # Bibliography and source register
 
-**Last checked:** 25 December 2026. The dedicated Java4Shell advisory, NCA newsletter and CERT-EU advisory were compared during the accuracy review; the technical discrepancy is recorded in entries 9, 10, 36 and 39. Dates are publication dates unless otherwise stated. The source register distinguishes primary legal/institutional material from independent reporting. Each source supports only the propositions stated in its own text.
+**Last checked:** 25 December 2026. The dedicated Java4Shell advisory, NCA newsletter and CERT-EU advisory were compared during the accuracy review; the technical discrepancy is recorded in entries 9, 10, 36, 39, 40 and 49. Dates are publication dates unless otherwise stated. The source register distinguishes primary legal/institutional material from independent reporting. Each source supports only the propositions stated in its own text.
 
 ## A. Predatorgate
 
