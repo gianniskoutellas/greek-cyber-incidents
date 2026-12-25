@@ -1,54 +1,59 @@
 # Greek Cyber Incidents
 ## Cybersecurity Governance, Institutional Resilience and Regulatory Accountability in Greece
 
-**Project type:** Independent research and practical GRC / digital-governance portfolio  
+**Project:** Independent research portfolio on cybersecurity governance and digital regulation  
 **Geographic focus:** Greece  
 **Release:** Initial research release, 25 December 2026  
 **Author:** Ioannis Koutellas
 
-This repository examines three distinct Greek cases through cybersecurity governance, institutional accountability, privacy, risk management and EU regulatory obligations.
+## Why this research
+This project examines three Greek cases that raise different questions about the relationship between cybersecurity, public institutions and accountability.
 
-## Research cases
+Predatorgate concerns commercial spyware, surveillance safeguards and institutional oversight. The GSIS incident raises questions about vulnerability management and the resilience of public digital services. Reporting on attacks against two ministries, considered alongside CrowdStrike's separate report about an unnamed Greek government entity, provides a basis for examining identity security and credential governance.
+
+The cases are analysed separately. Similarities in the public reporting are not treated as proof of shared actors, infrastructure or operations.
+
+## The three cases
 1. [Predatorgate](cases/01-predatorgate/README.md) — commercial spyware, privacy, fundamental rights and institutional oversight.
 2. [GSIS cyber incident](cases/02-gsis-incident/README.md) — vulnerability management, patch governance and public-sector cyber resilience.
-3. [Ministry-related incidents and CrowdStrike reporting](cases/03-ministry-intrusions/README.md) — official reporting on attempts against two ministries and a separate threat-intelligence report concerning an unnamed Greek government entity.
+3. [Reported cyber activity affecting Greek ministries](cases/03-ministry-intrusions/README.md) — official reporting on attempts against two ministries and a separate threat-intelligence report concerning an unnamed Greek government entity.
 
-## Case-study supporting analysis
+## Case-study analysis
 - Predatorgate: [institutional accountability](cases/01-predatorgate/institutional-accountability.md)
 - GSIS: [vulnerability management](cases/02-gsis-incident/vulnerability-management.md) and [NIS2 assessment](cases/02-gsis-incident/nis2-assessment.md)
-- Ministries: [identity and access governance](cases/03-ministry-intrusions/identity-access-analysis.md) and [NIS2 assessment](cases/03-ministry-intrusions/nis2-assessment.md)
+- Ministry-related reporting: [identity and access governance](cases/03-ministry-intrusions/identity-access-analysis.md) and [NIS2 assessment](cases/03-ministry-intrusions/nis2-assessment.md)
 
 ## Comparative and regulatory analysis
 - [Comparative findings](comparative-analysis/findings.md)
 - [Regulatory framework and Greek Law 5160/2024](comparative-analysis/regulatory-framework.md)
 - [Consolidated risk register](risk-assessment/risk-register.md)
 
-## Research methodology
+## Method and evidence
 - [Research methodology](methodology/research-methodology.md)
 - [Evidence classification](methodology/evidence-classification.md)
 - [Claim assessment register](methodology/claim-assessment-register.md)
 - [Scope and limitations](methodology/limitations.md)
-- [Source register and bibliography](references/bibliography.md)
+- [Bibliography and source register](references/bibliography.md)
 
-## Key analytical safeguards
-- Evidence labels are applied at claim level.
-- Official statements, independent reporting, allegations and inferences are distinguished.
-- The CrowdStrike report's Greek victim remains unnamed in the original publication. Media linkage to a named ministry is attributed, not treated as independently established.
-- The National Cybersecurity Authority's 1 December 2026 statement on ministry attack attempts is included alongside independent reporting.
-- The dedicated NCA Java4Shell advisory and CERT-EU describe CVE-2026-114938 as a Base64-decoding vulnerability. A separate NCA newsletter table entry for the same identifier lists an Oracle Java SE / GraalVM Compiler heap-based buffer overflow. The discrepancy is disclosed and not treated as resolved.
-- The GSIS Java vulnerability remains an unverified hypothesis in the absence of public technical evidence identifying the affected product, version, exploit path and patch state.
-- Greek Law 5160/2024 is analysed using its actual Greek article numbering, including the central-government scope and public-administration penalty provisions.
-- No cyber incident is treated as automatic proof of a NIS2, GDPR or other legal infringement.
+## Important distinctions in the evidence
+Several issues in these cases could easily be overstated. This repository takes care to keep them separate:
 
-## Scope and integrity statement
-This is an independent educational research project based on publicly available sources. It is not commissioned by a Greek public authority and is not an authorised security assessment, professional audit, legal opinion or regulatory investigation. No unauthorised systems were accessed. No non-public personal data, credentials, confidential information or sensitive operational details are reproduced. Identifiable individuals are mentioned only where necessary to summarise public proceedings and are attributed to published sources.
+- CrowdStrike's original report does not name its Greek government victim. Media reporting that links the victim to a named ministry is attributed as secondary reporting.
+- The National Cybersecurity Authority's statement of 1 December 2026 about attempts against the Ministries of Foreign Affairs and Justice is treated separately from CrowdStrike's report.
+- The dedicated NCA Java4Shell advisory and CERT-EU describe CVE-2026-114938 as a Base64-decoding vulnerability. A separate NCA newsletter table entry for the same identifier lists an Oracle Java SE / GraalVM Compiler heap-based buffer overflow. The discrepancy is recorded and remains unresolved.
+- The GSIS Java theory remains a reported hypothesis. Public sources do not identify the affected product and version, establish the exploit path or confirm the patch state.
+- Greek Law 5160/2024 is considered using its Greek article numbering, including the central-government scope and public-administration penalty provisions.
+- None of the cases is treated as automatic proof of a NIS2, GDPR or other legal infringement.
 
-The risk register contains provisional analytical themes, not validated findings about internal systems or controls. Legal analysis is preliminary and does not determine liability. Only competent authorities and courts can make authoritative determinations within their jurisdiction.
+## Scope and integrity
+This is independent educational research based on publicly available sources. It was not commissioned by a Greek public authority. It is not an authorised security assessment, professional audit, legal opinion or regulatory investigation. No unauthorised systems were accessed. The repository does not reproduce non-public personal data, credentials, confidential information or sensitive operational details. Identifiable individuals are mentioned only where necessary to describe public proceedings and are attributed to published sources.
+
+The risk register records provisional analytical themes, not verified findings about internal systems or controls. The legal analysis is preliminary and does not determine liability. Those determinations belong to the competent authorities and courts.
 
 ## Research status
-This release is a structured, source-led portfolio study. Some technical, judicial and regulatory questions remain unresolved because primary forensic evidence, internal control records and final decisions are not publicly available. Those limitations are stated rather than filled with speculation.
+The repository is a structured, source-led portfolio study. Some technical, judicial and regulatory questions remain open because the relevant forensic evidence, internal control records or final decisions are not publicly available. Those gaps are identified rather than filled with speculation.
 
 **Last reviewed:** 25 December 2026
 
-**Publication status:** Research corrections are incorporated. Manual owner verification of all external sources and final legal review remain necessary before public release.  
+**Publication status:** Research corrections have been incorporated. Manual verification of all external sources and a final legal review remain outstanding before public release.  
 **Repository visibility:** Private pending owner audit and publication decision.
