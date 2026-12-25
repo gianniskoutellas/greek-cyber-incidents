@@ -1,7 +1,7 @@
-# Greek Cyber Incidents
-## Cybersecurity Governance, Institutional Resilience and Regulatory Accountability in Greece
+# Greek Cybersecurity Governance & Accountability
+## Institutional resilience, surveillance and regulatory oversight in Greece
 
-**Project:** Independent research portfolio on cybersecurity governance and digital regulation  
+**Project:** Independent research portfolio on cybersecurity governance, digital regulation and institutional accountability  
 **Geographic focus:** Greece  
 **Release:** Initial research release, 25 December 2026  
 **Author:** Ioannis Koutellas
@@ -43,7 +43,7 @@ Several issues in these cases could easily be overstated. This repository takes 
 
 - CrowdStrike's original report does not name its Greek government victim. Media reporting that links the victim to a named ministry is attributed as secondary reporting.
 - The National Cybersecurity Authority's statement of 1 December 2026 about attempts against the Ministries of Foreign Affairs and Justice is treated separately from CrowdStrike's report.
-- The dedicated NCA Java4Shell advisory and CERT-EU describe CVE-2026-114938 as a Base64-decoding vulnerability. A separate NCA newsletter table entry for the same identifier lists an Oracle Java SE / GraalVM Compiler heap-based buffer overflow. The discrepancy is recorded and remains unresolved.
+- The dedicated NCA Java4Shell advisory and CERT-EU describe CVE-2026-114938 as a Base64-decoding vulnerability. A separate NCA newsletter table entry and Singapore CSA advisory describe a Java Compiler component issue under the same identifier. The discrepancy is recorded and remains unresolved.
 - The GSIS Java theory remains a reported hypothesis. Public sources do not identify the affected product and version, establish the exploit path or confirm the patch state.
 - Greek Law 5160/2024 is considered using its Greek article numbering, including the central-government scope and public-administration penalty provisions.
 - None of the cases is treated as automatic proof of a NIS2, GDPR or other legal infringement.
@@ -54,9 +54,8 @@ This is independent educational research based on publicly available sources. It
 The risk register records provisional analytical themes, not verified findings about internal systems or controls. The legal analysis is preliminary and does not determine liability. Those determinations belong to the competent authorities and courts.
 
 ## Research status
-The repository is a structured, source-led portfolio study. Some technical, judicial and regulatory questions remain open because the relevant forensic evidence, internal control records or final decisions are not publicly available. Those gaps are identified rather than filled with speculation.
+This is a structured, source-led portfolio study based on public material available at the review date. The source-verification log records the documents inspected and identifies remaining limits. Some technical, judicial and regulatory questions remain unresolved because the relevant forensic evidence, internal control records or final decisions are not public. Those gaps are identified rather than filled with speculation.
 
 **Last reviewed:** 25 December 2026
 
-**Publication status:** Research corrections have been incorporated. Manual verification of all external sources and a final legal review remain outstanding before public release.  
-**Repository visibility:** Private pending owner audit and publication decision.
+**Release status:** Initial research release. Material sources and legal instruments have been checked to the extent recorded in the verification log. This is not a peer-reviewed publication or professional audit. The repository owner should recheck time-sensitive proceedings and source updates before relying on the analysis.
