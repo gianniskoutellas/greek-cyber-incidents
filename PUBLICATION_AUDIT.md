@@ -19,7 +19,7 @@ This checklist is for the repository owner's final review. The project is not ma
 - [ ] Review source corrections or updates published after 25 December 2026.
 - [ ] Confirm that every material factual claim has a source.
 - [ ] Keep source claims attributed where they rely on anonymous officials, defence submissions or secondary media reporting.
-- [ ] Locate and assess the original National Cybersecurity Authority advisory reportedly issued on 18 November 2026 concerning Java. Until then, keep it marked as a second-hand media reference.
+- [ ] Recheck the National Cybersecurity Authority's 18 November 2026 Java4Shell advisory and CERT-EU Advisory 2026-021 (CVE-2026-114938).
 - [ ] Confirm the latest procedural status of the Predator appeal and the separate Supreme Court prosecutorial assessment.
 
 ## 3. Legal verification
@@ -65,7 +65,7 @@ This checklist is for the repository owner's final review. The project is not ma
 - [ ] Only after all relevant checks are complete: change repository visibility from Private to Public.
 
 ## Known limitations at release preparation
-- The original Java advisory referenced by December media reporting has not yet been directly located.
+- The 18 November National Cybersecurity Authority advisory identifies CVE-2026-114938 (Java4Shell). Its relationship to the GSIS incident remains unproven.
 - Publicly available forensic material for the GSIS incident is limited.
 - CrowdStrike's Greek government victim is anonymised in the original vendor report.
 - The relationship between the CrowdStrike case and ministry attack attempts is not established by primary public evidence.
