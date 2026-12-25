@@ -43,7 +43,7 @@ Controls are discussed as analytical benchmarks, not as evidence that a specific
 Risk entries describe plausible governance exposure based on public reporting. They are not validated findings about internal systems. Likelihood and impact ratings are qualitative and provisional. Where the evidence is insufficient, the entry is marked as an assessment question rather than a confirmed deficiency.
 
 ## 6. Reproducibility
-The source register links to public documents and reporting. Dates and status should be refreshed when new court, regulatory or technical material becomes available. Corrections should be documented transparently.
+The source register links to public documents and reporting. The [claim assessment register](claim-assessment-register.md) lists material propositions, their evidence labels, supporting sources and limits. Dates and status should be refreshed when new court, regulatory or technical material becomes available. Corrections should be documented transparently.
 
 ## 7. Research limitations
 The researcher has no access to classified information, internal system logs, forensic images, vulnerability scans, incident-response records, contracts or confidential regulatory files. No system testing was conducted.
