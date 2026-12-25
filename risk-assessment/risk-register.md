@@ -12,6 +12,12 @@
 | M-01 | Ministry-related | Potential persistence of authentication material | CrowdStrike report describes keys from a 2022 directory export used in an intrusion against an unnamed Greek entity | Privileged access, mailbox compromise, lateral movement | High if linkage and facts are confirmed | Authenticated logs, key metadata, rotation/revocation records, identity-provider telemetry |
 | M-02 | Ministry-related | Exposure of VPN configuration or client credentials | CrowdStrike report describes VPN details and a key reportedly associated with a prior leak | Unauthorised remote access | High if valid credential use is confirmed | VPN logs, key validity, revocation history, incident-response evidence |
 | M-03 | Ministry-related | Attribution uncertainty across separate reporting | CrowdStrike anonymised victim; media linked it to Foreign Ministry; Justice Ministry scope unclear | Misattribution and flawed accountability analysis | High research-integrity risk | Official attribution, full forensic report, judicial or regulator documents |
+| E-01 | Cross-case | Source-record inconsistency for CVE-2026-114938 | Dedicated NCA advisory/CERT-EU description differs from the NCA newsletter table entry | Incorrect technical characterisation and weakened research credibility | High until clarified | Written clarification or corrected authoritative record from the relevant publishers |
+| E-02 | Cross-case | Incomplete claim-level traceability | Some narrative claims point only to a general bibliography section | Slower verification and risk of unsupported paraphrase | Medium | Numbered source references attached to each material factual claim |
+
+## Evidence-quality risks
+
+E-01 and E-02 concern the quality and traceability of this research, not a cybersecurity weakness in any public institution. They should not be combined with operational risk ratings or presented as findings about the organisations discussed.
 
 ## Assessment conventions
 - “High” indicates potentially serious consequences if the described condition is confirmed. It is not a measured likelihood or official risk rating.
