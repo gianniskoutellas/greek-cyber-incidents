@@ -37,3 +37,8 @@ The incident is a useful case for examining vulnerability and patch governance, 
 
 ### Sources
 See [bibliography](../../references/bibliography.md), particularly Kathimerini reporting dated 4, 5 and 7 December 2026.
+
+### Supporting assessments
+
+- [Vulnerability-management assessment](vulnerability-management.md)
+- [NIS2 / Law 5160/2024 applicability assessment](nis2-assessment.md)
