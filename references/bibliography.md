@@ -1,6 +1,6 @@
 # Bibliography and source register
 
-**Last checked:** 25 December 2026. Dates are publication dates unless otherwise stated. The source register distinguishes primary legal/institutional material from independent reporting. Each source supports only the propositions stated in its own text.
+**Last checked:** 25 December 2026. The dedicated advisory, NCA newsletter, CERT-EU advisory and NVD record were compared during the subsequent accuracy review; the apparent discrepancy is recorded in entries 9, 10, 36 and 37. Dates are publication dates unless otherwise stated. The source register distinguishes primary legal/institutional material from independent reporting. Each source supports only the propositions stated in its own text.
 
 ## A. Predatorgate
 
@@ -53,6 +53,14 @@
 
 33. ISO. ISO/IEC 27001:2022, Information security management systems — Requirements. https://www.iso.org/standard/27001
 34. NIST. SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations. https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+
+## G. Additional source records
+
+35. eKathimerini. “Bid to reopen Predator spyware investigation rejected.” 18 November 2026. Reports the Supreme Court Prosecutor's rejection of a September complaint seeking to reopen the archived investigation. https://www.ekathimerini.com/news/1321667/
+
+36. National Cybersecurity Authority of Greece. *Newsletter on system vulnerabilities and cybersecurity news*, 18–20 November 2026, CVE table. The table entry for CVE-2026-114938 identifies an Oracle Java SE / GraalVM Compiler component heap-based buffer overflow. This appears inconsistent with the Authority's dedicated Java4Shell advisory and CERT-EU Advisory 2026-021. https://cyber.gov.gr/wp-content/uploads/2026/11/NCSA_Newsletter_2026-11-18_to_2026-11-20.pdf
+
+37. National Institute of Standards and Technology. National Vulnerability Database, CVE-2026-114938. Record consulted for the vulnerability entry referenced in the NCA newsletter. https://nvd.nist.gov/vuln/detail/CVE-2026-114938
 
 ## Source-quality and currency notes
 
