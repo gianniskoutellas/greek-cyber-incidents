@@ -62,7 +62,7 @@
 
 37. Euro2day. “Supreme Court: New probe into wiretapping after Dilian testimony.” 11 December 2026. Reports the Supreme Court Prosecutor's assignment of a deputy prosecutor to assess new evidence and whether grounds existed to reopen the archived investigation concerning the National Intelligence Service. https://www.euro2day.gr/en/article/2384418/supreme-court-new-probe-into-wiretapping-after-dil
 
-38. Greece. Law 5256/2025, Government Gazette A' 223, 8 December 2025, Articles 30–31. Article 30 added Article 3(8A) to Law 5160/2024, excluding Higher Education Institutions from Part A. Article 31 corrected provisions in Articles 24 and 26, including Article 26(4). https://www.dsanet.gr/Epikairothta/Nomothesia/20250100223.pdf
+38. Greece. Law 5256/2025, Government Gazette A' 223, 8 December 2025, Articles 30–31. Article 30 added Article 3(8A) to Law 5160/2024, excluding Higher Education Institutions from Part A. Article 31 corrected provisions in Articles 24 and 26, including Article 26(4). https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2025/20250100223.pdf
 
 ## Source-quality and currency notes
 
