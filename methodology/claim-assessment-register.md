@@ -1,0 +1,26 @@
+# Claim assessment register
+## Material claims, evidence and limits
+
+This register makes the evidence chain explicit. Labels apply to the proposition as phrased, not to the entire incident.
+
+| ID | Proposition | Evidence label | Principal source | What it supports | What it does not establish |
+|---|---|---|---|---|---|
+| PG-01 | Predator-related surveillance became public in Greece in 2022. | CONFIRMED / OFFICIALLY REPORTED | PACE Doc. 16470; PACE Resolution 2513 | The scandal and subsequent institutional scrutiny. | A complete list of all affected persons or operators. |
+| PG-02 | Four individuals were convicted at first instance in February 2026 in proceedings linked to Predator. | OFFICIALLY REPORTED | Reuters; PACE Doc. 16470 | First-instance convictions and sentences as reported. | Final guilt after appeal or criminal responsibility of EYP/state officials. |
+| PG-03 | Defence counsel presented documents in December 2026 which they said linked EYP to purchase/use of Predator. | INDEPENDENTLY REPORTED / ALLEGED | Reuters, OCCRP/Inside Story, eKathimerini | The presentation of documents and content attributed to the defence. | Authentication, provenance, truth of the statements or a final finding of state procurement. |
+| PG-04 | Dilian did not attend the scheduled 23 December appearance before Supreme Court prosecutors and requested a new date. | INDEPENDENTLY REPORTED | To Vima, 23 December 2026 | Reported procedural status. | A decision to reopen the archived investigation. |
+| GS-01 | GSIS systems were affected by a serious cyber incident in early December 2026. | INDEPENDENTLY REPORTED / OFFICIALLY ATTRIBUTED | eKathimerini, 4 December 2026 | Reporting of suspicious activity and a Ministry statement. | Full affected-system scope or forensic cause. |
+| GS-02 | A Java vulnerability may have been exploited. | INDEPENDENTLY REPORTED / UNCONFIRMED | eKathimerini, 4–5 December 2026 | An official-source hypothesis reported by media. | Product, version, CVE, exploit path, patch availability or patch status. |
+| GS-03 | Data may have been compromised. | UNCONFIRMED | eKathimerini, 4 December 2026 | An investigation into possible compromise. | Confirmed exfiltration or a confirmed personal-data breach. |
+| MIN-01 | The National Cybersecurity Authority said attempts against the Foreign Affairs and Justice ministries were handled and did not spread to other networks or infrastructure. | OFFICIALLY REPORTED | Authority statement, 1 December 2026 | The Authority's public account of the response and containment. | Independent forensic validation of every aspect of the incident or the underlying intrusion method. |
+| MIN-02 | A known Chinese group may have been responsible for the ministry attacks. | INDEPENDENTLY REPORTED / ATTRIBUTED ASSESSMENT | Reuters, 1 December 2026 | The Authority chief's qualified assessment as reported by Reuters. | A definitive attribution or state sponsorship determination. |
+| MIN-03 | CrowdStrike described access to an unnamed Greek government entity using authentication material in an old directory export and VPN-related information. | INDEPENDENTLY REPORTED | CrowdStrike, 29 October 2026 | CrowdStrike's threat-intelligence findings for an unnamed victim. | The identity of the victim or its identification as either named ministry. |
+| MIN-04 | The CrowdStrike victim was the Ministry of Foreign Affairs. | UNCONFIRMED / SECONDARY ATTRIBUTION | Greek media reporting | That media outlets made this identification. | Confirmation by CrowdStrike or an official Greek source. |
+
+## How to use this register
+- Cite the source at the point where a claim appears.
+- Keep the evidence label next to the claim.
+- Upgrade a label only when a stronger source directly supports the same proposition.
+- Record contradictory primary sources rather than silently choosing one.
+- Record a publication date and an event date separately when they differ.
+- Recheck procedural status before making public presentations or job-application claims.
