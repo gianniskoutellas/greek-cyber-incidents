@@ -8,7 +8,7 @@
 
 - **OPENED AND CONTENT CHECKED:** the linked source was accessible and its relevant content was inspected.
 - **OPENED, LIMITED CHECK:** the source was accessible but only selected content or metadata was checked.
-- **SEARCH-RESULT CHECK:** the publisher, title or relevant extract was visible in a search result, but the full linked document was not inspected.
+- **LISTING CHECKED, TEXT NOT OPENED:** an official register confirms the instrument's identity and subject, but its full text was not inspected.
 - **NOT VERIFIED IN THIS PASS:** no successful content check was completed.
 - **CONFLICT REQUIRES FOLLOW-UP:** accessible sources provide materially different descriptions or accounts.
 
