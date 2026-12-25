@@ -31,12 +31,18 @@ The issues can be mapped to established control frameworks as a way of organisin
 
 This is a thematic mapping, not a formal statement of conformity. The relevant control set would depend on the system, risk and chosen baseline.
 
-## 5. Assessment
+## 5. Greek public-sector implementation context
+
+NCA Circular 20718/8 June 2026 sets priority cybersecurity measures for public-sector services within the scope of Law 5160/2024. It calls for MFA on internet-accessible user accounts, administrative accounts and supplier/service-provider accounts with infrastructure access. It also sets implementation timelines for MFA and other measures and identifies the Ministries of Foreign Affairs and Justice among the addressees [44].
+
+This provides relevant national implementation context for the IAM themes discussed above. The circular's addressee list does not prove that either Ministry was within scope for every activity or system, nor does it establish whether the measures were implemented. The circular itself states that the listed priority actions do not amount to full compliance with the law and the National Cybersecurity Requirements Framework.
+
+## 6. Assessment
 If the report accurately describes authentication material remaining usable after a long period and being used to obtain privileged access, it raises significant questions about credential lifecycle, privileged identity and secret-management governance.
 
 That remains a conditional assessment. The public evidence is a vendor report about an unnamed victim. This repository cannot test the underlying logs, confirm the victim's identity or establish how the affected organisation's internal controls were designed or operated.
 
-## 6. Evidence needed for a defensible finding
+## 7. Evidence needed for a defensible finding
 - Authoritative confirmation of the victim's identity and incident scope.
 - Forensic evidence linking the reported authentication material to the access.
 - Relevant access, token and mailbox audit records.
@@ -45,5 +51,5 @@ That remains a conditional assessment. The public evidence is a vendor report ab
 - Control design documents and evidence of control operation.
 - Incident-response and remediation records.
 
-## 7. Sources
-CrowdStrike's original report is listed in the [bibliography](../../references/bibliography.md). Reporting about the ministry attempts is documented separately in the [case overview](README.md).
+## 8. Sources
+CrowdStrike's original report and the NCA's public-sector implementation circular are listed in the [bibliography](../../references/bibliography.md), entries 21 and 44. Reporting about the ministry attempts is documented separately in the [case overview](README.md).
