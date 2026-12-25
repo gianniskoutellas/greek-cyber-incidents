@@ -12,23 +12,54 @@
 - **NOT VERIFIED IN THIS PASS:** no successful content check was completed.
 - **CONFLICT REQUIRES FOLLOW-UP:** accessible sources provide materially different descriptions or accounts.
 
-## High-priority sources checked
+## Source-by-source verification register
 
-| Bibliography entry | Source | Status | What was checked |
-|---|---|---|---|
-| 1 | PACE Doc. 16470 | OPENED AND CONTENT CHECKED | Report identity and relevant section discussing Predator and democratic concerns. |
-| 2 | PACE Resolution 2513 (2023) | OPENED, LIMITED CHECK | Official adopted-text page and document identity. |
-| 3 | Reuters, 21 December 2026 | SEARCH-RESULT CHECK | Search result confirms the report's subject and that documents were presented by defence counsel. Full page could not be opened in this pass. |
-| 5 | OCCRP / Inside Story, 22 December 2026 | OPENED AND CONTENT CHECKED | Reported contents of documents submitted by defence lawyers and attribution of claims to the defence. |
-| 8 | To Vima, 23 December 2026 | SEARCH-RESULT CHECK | Reported request for a new prosecutorial appearance date and appeal adjournment. |
-| 9 | National Cybersecurity Authority Java advisory | OPENED AND CONTENT CHECKED | Date, CVE identifier, Base64/JVM description, conditions and recommendations. |
-| 10 | CERT-EU Advisory 2026-021 | OPENED AND CONTENT CHECKED | Date, CVE identifier, Base64 decoder description, affected product ranges and recommendations. |
-| 16 | Ministry of Digital Governance press release, 10 December 2026 | NOT VERIFIED IN THIS PASS | Retained as an official source in the bibliography; full PDF content was not reopened in this pass. |
-| 19 | National Cybersecurity Authority statement, 1 December 2026 | OPENED AND CONTENT CHECKED | Official statement acknowledging attempts against both ministries and reporting containment. |
-| 20 | Reuters, 1 December 2026 | NOT VERIFIED IN THIS PASS | Retained as secondary reporting; full page was not reopened in this pass. |
-| 21 | CrowdStrike, 29 October 2026 | OPENED, LIMITED CHECK | Original vendor report page and its identity as reporting about an unnamed Greek government entity. |
-| 30 | Law 5160/2024, Government Gazette A' 195 | OPENED AND CONTENT CHECKED | Official Gazette PDF, law identity and text structure. Relevant provisions are cited in the regulatory analysis. |
-| 38 | Law 5256/2025, Government Gazette A' 223 | SEARCH-RESULT CHECK | National Printing Office legislation search confirms Law 5256/2025, Gazette A' 223, dated 8 December 2025. The linked Gazette PDF could not be opened by the browser in this pass. Articles 30–31 were cross-checked against accessible legal-text reproductions. |
+| Entry | Source record | Status on 25 December 2026 | Verification note |
+|---:|---|---|---|
+| 1 | PACE Doc. 16470 | OPENED AND CONTENT CHECKED | Official report identity, date and Predator sections inspected. |
+| 2 | PACE Resolution 2513 (2023) | OPENED AND CONTENT CHECKED | Official adopted text inspected. |
+| 3 | Reuters, 21 December 2026 | OPENED AND CONTENT CHECKED | Reported defence-submitted end-user certificate and Kontoleon's invocation of official secrecy. |
+| 4 | OCCRP / Inside Story, 11 December 2026 | OPENED AND CONTENT CHECKED | Dilian's appeal-court claim checked and attributed to him. |
+| 5 | OCCRP / Inside Story, 22 December 2026 | OPENED AND CONTENT CHECKED | Reported dossier contents and government denial inspected. |
+| 6 | eKathimerini, 21 December 2026 | OPENED AND CONTENT CHECKED | Export-license presentation and witness response inspected. |
+| 7 | eKathimerini, 22 December 2026 | OPENED AND CONTENT CHECKED | Defence dossier account inspected. |
+| 8 | To Vima, 23 December 2026 | OPENED AND CONTENT CHECKED | Updated hearing account inspected. |
+| 9 | NCA Java4Shell advisory, 18 November 2026 | OPENED AND CONTENT CHECKED | CVE identifier, technical summary and recommendations inspected. |
+| 10 | CERT-EU Advisory 2026-021 | OPENED AND CONTENT CHECKED | Technical conditions, affected versions and recommendations inspected. |
+| 11 | eKathimerini, 4 December 2026, suspicious activity report | NOT VERIFIED IN FULL | Direct page was not accessible in this pass. Do not rely on it where another accessible source supports the same point. |
+| 12 | eKathimerini, 4 December 2026, possible data breach report | OPENED AND CONTENT CHECKED | Reported Java hypothesis and unresolved data-compromise question inspected. |
+| 13 | eKathimerini, 7 December 2026, NCA website denial | OPENED AND CONTENT CHECKED | NCA denial and stated network separation inspected. |
+| 14 | eKathimerini, 8 December 2026, AI tools / ARTEX | OPENED AND CONTENT CHECKED | Successful access to at least one system segment, attempted access elsewhere and unnamed-source ARTEX claims inspected. |
+| 15 | Euro2day, 8 December 2026, minister's statement | OPENED AND CONTENT CHECKED | Minister's statement that services were not taken offline and no data breach had been identified at that point inspected. |
+| 16 | Ministry press release, 10 December 2026 | LINK NOT OPENED IN THIS PASS | The linked official PDF was not successfully opened. Its dated claims are cross-checked against the accessible 10 December Euro2day briefing and 14 December Kathimerini reconstruction, but the original PDF still requires direct verification. |
+| 17 | Euro2day, 10 December 2026 | OPENED AND CONTENT CHECKED | Continuing attempts, digital-forensic analysis, operational continuity and officials' statements about attempted data extraction inspected. |
+| 18 | eKathimerini, 14 December 2026, GSIS reconstruction | OPENED AND CONTENT CHECKED | Timeline, reported 20,000 attempts from 1,300 computers, continuing external attempts and differing accounts about data copying inspected. |
+| 19 | NCA statement, 1 December 2026 | OPENED AND CONTENT CHECKED | Official statement says ministry attempts were addressed, critical systems protected and effects did not spread. |
+| 20 | Reuters, 1 December 2026 | OPENED AND CONTENT CHECKED | Qualified attribution statement (“may”) and limits of public detail inspected. |
+| 21 | CrowdStrike, 29 October 2026 | OPENED AND CONTENT CHECKED | Original vendor report inspected. It describes an unnamed Greek government entity and the reported credential/VPN activity. |
+| 22 | Proto Thema, 1 December 2026 | OPENED AND CONTENT CHECKED | Secondary identification of the CrowdStrike victim as the Foreign Ministry inspected and retained as unconfirmed. |
+| 23 | Proto Thema, 2 December 2026 | OPENED AND CONTENT CHECKED | Secondary reporting and its attribution language inspected. |
+| 24 | NIS2 Directive, EUR-Lex | OPENED AND CONTENT CHECKED | Official legal text and identity inspected. |
+| 25 | GDPR, EUR-Lex | OPENED AND CONTENT CHECKED | Official legal text and material-scope provisions inspected. |
+| 26 | ePrivacy Directive, EUR-Lex | OPENED AND CONTENT CHECKED | Official legal text and identity inspected. |
+| 27 | Law Enforcement Directive, EUR-Lex | OPENED AND CONTENT CHECKED | Official legal text and purpose-specific scope inspected. |
+| 28 | EU Charter, EUR-Lex | OPENED, LIMITED CHECK | Official text destination and instrument identity checked; individual provisions were not independently analysed in this pass. |
+| 29 | European Convention on Human Rights, Council of Europe | OPENED AND CONTENT CHECKED | Official Convention page and text information inspected. |
+| 30 | Law 5160/2024, Government Gazette A' 195 | OPENED AND CONTENT CHECKED | Official Gazette PDF inspected, including Articles 3, 4, 26 and 30. |
+| 31 | NCA Greek cybersecurity legislation portal | OPENED AND CONTENT CHECKED | Official portal and its listing of current Greek instruments inspected. |
+| 32 | Mitos registration procedure | OPENED AND CONTENT CHECKED | Government registry description and inclusion of central-government bodies inspected. |
+| 33 | ISO/IEC 27001:2022 | OPENED AND CONTENT CHECKED | ISO's official standard page and edition metadata inspected. |
+| 34 | NIST SP 800-53 Rev. 5 | OPENED AND CONTENT CHECKED | NIST publication page inspected. NIST notes the 5.2.0 minor release of 27 August 2025. |
+| 35 | eKathimerini, 18 November 2026, Predator reopening complaint | OPENED AND CONTENT CHECKED | Rejection of the earlier complaint and stated reasoning inspected. |
+| 36 | NCA newsletter, 18–20 November 2026 | OPENED AND CONTENT CHECKED | PDF opened and the CVE-2026-114938 row inspected. It lists Oracle Java SE / GraalVM, Compiler and heap-based buffer overflow. |
+| 37 | Euro2day, 11 December 2026, new prosecutorial assessment | OPENED AND CONTENT CHECKED | Assignment to a deputy prosecutor to assess whether new evidence justifies retrieving the archived file inspected. |
+| 38 | Law 5256/2025, Government Gazette A' 223 | PARTIALLY VERIFIED | Gazette PDF link was not accessible in this pass. The law identity/date and Articles 30–31 were cross-checked against the National Printing Office catalogue and accessible legal-text reproductions. Article 31's corrections to Articles 24(9), 26(4) and 26(9) were checked. |
+| 39 | Cyber Security Agency of Singapore, 18 November 2026 | OPENED AND CONTENT CHECKED | CVE-2026-114938 described as affecting the Java Compiler component; affected products and Oracle advisory reference inspected. |
+| 40 | dormakaba advisory DKSA-26-19-111 | OPENED AND CONTENT CHECKED | Advisory inspected. It describes the Base64 decoder issue and affected product configurations. |
+| 41 | NCA Greek legislation portal | OPENED AND CONTENT CHECKED | Same official portal as entry 31; added to make the current implementation-source trail explicit. |
+| 42 | Joint Ministerial Decision 1381/2025, B' 463 | LISTING CHECKED, TEXT NOT OPENED | The NCA portal lists the decision and subject (registration platform). The full decision text was not opened in this pass. |
+| 43 | Joint Ministerial Decision 1899/2025, B' 4250 | LISTING CHECKED, TEXT NOT OPENED | The NCA portal lists the decision and subject (security-officer qualifications and duties). The full decision text was not opened in this pass. |
+| 44 | NCA Circular 20718, 8 June 2026 | LISTING CHECKED, TEXT NOT OPENED | The NCA portal lists the circular and subject (implementation of cybersecurity measures by public-sector services within Law 5160/2024). The full circular text was not opened in this pass. |
 
 ## CVE-2026-114938: unresolved source discrepancy
 
@@ -44,14 +75,14 @@ The last two descriptions are not simply a one-off newsletter typo. The availabl
 
 ## Scope of this verification pass
 
-This was a targeted check of high-impact legal, institutional and technical sources. It was **not** a complete re-opening and line-by-line validation of all 38 bibliography entries. Sources marked as not verified or search-result check must not be described as fully validated.
+This was a source-by-source check of the bibliography records and a content check of the most material legal, institutional and technical sources. It was **not** a line-by-line validation of every factual sentence against every underlying document. Entries marked not verified, partially verified or listing checked must not be described as fully validated. The 14 December GSIS reconstruction introduced a further attributed discrepancy over whether there was evidence of an attempt to copy data; the case analysis now records both accounts without resolving them.
 
 Before external publication:
-1. Reopen every bibliography entry.
-2. Confirm that the link resolves to the intended source.
-3. Match each material claim to the exact supporting passage.
-4. Record any correction, changed URL or source limitation.
-5. Recheck procedural and incident status close to the date of publication.
+1. Reopen entries 11 and 16 and obtain the full official press release PDF.
+2. Obtain and inspect the original Gazette PDF for Law 5256/2025.
+3. Obtain and inspect the full texts of the 2025 registration and security-officer decisions and the 8 June 2026 circular.
+4. Check every remaining factual sentence in the repository against its cited passage, including all table entries and risk-register bases.
+5. Recheck procedural and incident status immediately before publication.
 
 ## Publication control
 
