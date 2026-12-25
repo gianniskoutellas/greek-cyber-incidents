@@ -62,7 +62,11 @@
 
 37. Euro2day. “Supreme Court: New probe into wiretapping after Dilian testimony.” 11 December 2026. Reports the Supreme Court Prosecutor's assignment of a deputy prosecutor to assess new evidence and whether grounds existed to reopen the archived investigation concerning the National Intelligence Service. https://www.euro2day.gr/en/article/2384418/supreme-court-new-probe-into-wiretapping-after-dil
 
-38. Greece. Law 5256/2025, Government Gazette A' 223, 8 December 2025, Articles 30–31. Article 30 added Article 3(8A) to Law 5160/2024, excluding Higher Education Institutions from Part A. Article 31 corrected provisions in Articles 24 and 26, including Article 26(4). https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2025/20250100223.pdf
+38. Greece. Law 5256/2025, Government Gazette A' 223, 8 December 2025, Articles 30–31. Article 30 added Article 3(8A) to Law 5160/2024, excluding Higher Education Institutions from Part A. Article 31 corrected provisions in Articles 24 and 26, including Article 26(4). The National Printing Office legislation catalogue confirms the law number, Gazette issue and date. https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2025/20250100223.pdf ; catalogue: https://search.et.gr/el/search-legislation/?legislationCatalogues=1&legislationNumber=5256&selectYear=2025
+
+39. Cyber Security Agency of Singapore. “High-Severity Vulnerability in Java Products.” 18 November 2026. Describes CVE-2026-114938 as affecting the Java Compiler component and cites Oracle's advisory. This description differs from the Base64-decoder account in CERT-EU and the dedicated NCA advisory. https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-166/
+
+40. dormakaba. “Java4Shell OpenJDK Vulnerability,” Security Advisory DKSA-26-19-111, 19 November 2026. Describes CVE-2026-114938 as an out-of-bounds write in the OpenJDK Base64 decoder and documents affected product configurations. https://assets.ctfassets.net/y0dk4vkszqeh/4F51Ey69iW43D6vCG5Y4Qu/2ad71133a86f277a14c6f66ab25016b3/DKSA-26-19-111_Java4Shell_OpenJDK.pdf
 
 ## Source-quality and currency notes
 
