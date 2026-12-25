@@ -14,7 +14,7 @@ The National Cybersecurity Authority's 1 December 2026 statement said attempts a
 | Exclusion | Article 3(6) | Public-administration activities in national security, public order, defence or law enforcement are excluded as provided by the law. Apply to the particular entity/activity, not by assumption. |
 | Specific exemption | Article 30(2)(β) | Check whether a relevant joint ministerial decision has exempted a specific entity. No such decision has been identified in this portfolio. |
 
-The National Registry of Administrative Procedures (Mitos) describes a mandatory registration process for entities within Law 5160/2024 and explicitly includes central-government bodies. This supports the importance of the statutory public-administration scope, but it does not prove that a particular system or department was registered or subject to every operational duty.
+Joint Ministerial Decision 1381/2025, Article 3(1)(β), expressly includes central-government bodies as defined by Article 14(1)(γ) of Law 4270/2014 in the registration-platform procedure, where they qualify as essential or important entities under Article 4 of Law 5160/2024 [42]. Decision 1645/2025 later extended the initial submission deadlines to 30 May 2025 [48]. The current Mitos procedure page was last updated on 15 October 2026 and states that the procedure is under revision because of changes in the legal framework. It should therefore be treated as an administrative summary, not as the controlling legal text. Neither the decision nor the registry page proves that a particular system or department was registered or subject to every operational duty.
 
 ## 3. Relevant obligations
 
@@ -42,4 +42,4 @@ The statutory fine framework and due-process requirements are set out in the [ce
 The law provides a clear framework for asking whether central-government entities had adequate governance, risk-management and incident-reporting arrangements. The public statement of containment is relevant but does not reveal the underlying control evidence. No breach, fine, or failure of a particular ministry control is established here.
 
 ## 7. Sources
-See the [Regulatory framework](../../comparative-analysis/regulatory-framework.md) and [bibliography](../../references/bibliography.md), especially Law 5160/2024, the Mitos registration procedure, the National Cybersecurity Authority statement of 1 December 2026 and Reuters.
+See the [Regulatory framework](../../comparative-analysis/regulatory-framework.md) and [bibliography](../../references/bibliography.md), especially Law 5160/2024, Joint Ministerial Decisions 1381/2025 and 1645/2025 [42, 48], the NCA statement of 1 December 2026 and Reuters [19, 20].
