@@ -16,9 +16,9 @@ There is an important distinction between that reported hypothesis and what has 
 - **10 December 2026 — OFFICIALLY REPORTED:** In a Ministry press release following a press conference, officials said that no personal-data leak had been identified to date and that digital services had continued to operate. The GSIS Secretary General said external intrusion attempts were continuing, although no internal traffic was then being recorded. The press release said the investigation and log analysis were ongoing. [16]
 
 ### CVE source note: CVE-2026-114938
-The dedicated National Cybersecurity Authority advisory and CERT-EU Advisory 2026-021 describe CVE-2026-114938 as a Java Virtual Machine Base64-decoding memory-corruption vulnerability. The NCA newsletter for 18–20 November 2026 contains a table entry for the same identifier, but describes an Oracle Java SE / GraalVM Compiler component heap-based buffer overflow. That description appears inconsistent with the dedicated advisory and CERT-EU account.
+The technical descriptions associated with CVE-2026-114938 are not consistent across the sources reviewed. The National Cybersecurity Authority's dedicated advisory, CERT-EU Advisory 2026-021 and a dormakaba security advisory describe a memory-corruption issue in the Java Virtual Machine's accelerated Base64 decoder. By contrast, the NCA newsletter table and the Cyber Security Agency of Singapore describe the Java Compiler component and a heap-based buffer overflow. Both sets of sources use the same CVE identifier.
 
-The discrepancy is left unresolved here. Neither description establishes that GSIS used an affected deployment or that the CVE was exploited during the incident.
+This is not treated as a confirmed typo. The available material does not establish whether the difference reflects an upstream CVE data issue, product-specific descriptions, a publication error or another explanation. The discrepancy remains unresolved. None of these sources establishes that GSIS used an affected deployment or that CVE-2026-114938 was exploited during the incident. See the [source verification log](../../methodology/source-verification-log.md) for the comparison.
 
 ### What the public record does not establish
 - Whether GSIS used an affected Java/OpenJDK product and version.
