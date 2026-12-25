@@ -1,0 +1,28 @@
+# Consolidated risk register
+## Public-information-based analytical register
+
+**Important:** These are provisional risk themes inferred from public reporting. They are not verified findings about internal controls or actual system configurations.
+
+| ID | Case | Risk theme | Public evidence basis | Potential impact | Provisional priority | Evidence needed |
+|---|---|---|---|---|---|---|
+| P-01 | Predatorgate | Insufficient independent oversight of intrusive surveillance | Documented controversy, court proceedings and Council of Europe scrutiny | Fundamental-rights harm, loss of trust, weak remedy | High | Full oversight records, legal authorisations, final judicial findings |
+| P-02 | Predatorgate | Limited transparency and remedy for affected persons | Publicly documented disputes over investigation scope and accountability | Delayed detection, inadequate redress | High | Complete case files, regulator decisions, victim notification/remedy records |
+| G-01 | GSIS | Potential vulnerability/patch governance weakness | Media report of suspected Java vulnerability; no public patch-state evidence | System compromise, data exposure, service disruption | Unrated pending evidence | Asset inventory, product/version, CVE if any, patch records, exposure and forensic findings |
+| G-02 | GSIS | Uncertain incident impact and data-breach status | Authorities reportedly investigating possible data compromise | Delayed notification or inaccurate public understanding | Unrated pending evidence | Forensic exfiltration findings, data classification, controller assessment, notification records |
+| M-01 | Ministry-related | Potential persistence of authentication material | CrowdStrike report describes keys from a 2022 directory export used in an intrusion against an unnamed Greek entity | Privileged access, mailbox compromise, lateral movement | High if linkage and facts are confirmed | Authenticated logs, key metadata, rotation/revocation records, identity-provider telemetry |
+| M-02 | Ministry-related | Exposure of VPN configuration or client credentials | CrowdStrike report describes VPN details and a key reportedly associated with a prior leak | Unauthorised remote access | High if valid credential use is confirmed | VPN logs, key validity, revocation history, incident-response evidence |
+| M-03 | Ministry-related | Attribution uncertainty across separate reporting | CrowdStrike anonymised victim; media linked it to Foreign Ministry; Justice Ministry scope unclear | Misattribution and flawed accountability analysis | High research-integrity risk | Official attribution, full forensic report, judicial or regulator documents |
+
+## Assessment conventions
+- “High” indicates potentially serious consequences if the described condition is confirmed. It is not a measured likelihood or official risk rating.
+- “Unrated pending evidence” means available public material is insufficient for a defensible likelihood/impact score.
+- No control deficiency should be recorded as confirmed without control design/operation evidence.
+- Remediation suggestions are generic control recommendations, not instructions about any specific live government system.
+
+## Generic control recommendations
+- Maintain asset and software inventories with accountable owners.
+- Use risk-based vulnerability triage, patch testing, deployment tracking and documented exceptions.
+- Rotate, revoke and monitor credentials and cryptographic keys according to risk and lifecycle events.
+- Apply least privilege, privileged-access separation and strong authentication.
+- Retain security logs and test incident detection, response and recovery.
+- Establish clear incident classification, reporting and communications responsibilities.
