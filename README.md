@@ -1,41 +1,45 @@
 # Greek Cyber Incidents
 ## Cybersecurity Governance, Institutional Resilience and Regulatory Accountability in Greece
 
-**Project type:** Independent research and practical GRC / digital-governance assessment  
+**Project type:** Independent research and practical GRC / digital-governance portfolio  
 **Geographic focus:** Greece  
-**Status:** Initial research release | Evidence review required before public publication  
+**Release:** Initial research release, 25 December 2026  
 **Author:** Ioannis Koutellas
 
-This repository examines three distinct Greek cases through the perspectives of cybersecurity governance, institutional accountability, privacy, risk management and EU regulatory obligations.
+This repository examines three distinct Greek cases through cybersecurity governance, institutional accountability, privacy, risk management and EU regulatory obligations.
 
-### Case studies
+## Research cases
 1. [Predatorgate](cases/01-predatorgate/README.md) — commercial spyware, privacy, fundamental rights and institutional oversight.
 2. [GSIS cyber incident](cases/02-gsis-incident/README.md) — vulnerability management, patch governance and public-sector cyber resilience.
-3. [Ministry-related intrusions](cases/03-ministry-intrusions/README.md) — reported cyber activity affecting the Ministries of Foreign Affairs and Justice, credential governance and identity security.
+3. [Ministry-related incidents and CrowdStrike reporting](cases/03-ministry-intrusions/README.md) — official reporting on attempts against two ministries and a separate threat-intelligence report concerning an unnamed Greek government entity.
 
-### Comparative analysis
-See [Comparative findings](comparative-analysis/findings.md) and [Regulatory framework](comparative-analysis/regulatory-framework.md).
-
-### Methodology
-The project uses claim-level evidence classifications and separates established facts from official statements, independent reporting, allegations and analytical inference. Read the [research methodology](methodology/research-methodology.md), [evidence classification](methodology/evidence-classification.md) and [limitations](methodology/limitations.md).
-
-### Important scope and integrity statement
-This is an independent educational research project based exclusively on publicly available material. It is not commissioned by a Greek public authority and is not an authorised security assessment, professional audit, legal opinion or regulatory investigation. No unauthorised systems were accessed. No confidential information, personal data or operationally sensitive credentials are reproduced.
-
-A cyber incident does not by itself establish a legal infringement. Regulatory analysis in this repository is preliminary and identifies questions, applicability conditions and evidence gaps. Only competent authorities and courts can make authoritative determinations within their jurisdiction.
-
-### Research status
-This initial release provides a structured, source-led assessment. Some questions remain unresolved because primary technical evidence, full incident reports, affected-system details or final judicial/regulatory determinations are not publicly available. Those gaps are stated rather than filled with speculation.
-
-### Navigation
-- [Predatorgate](cases/01-predatorgate/README.md)
-- [GSIS incident](cases/02-gsis-incident/README.md)
-- [Ministry intrusions](cases/03-ministry-intrusions/README.md)
+## Comparative and regulatory analysis
 - [Comparative findings](comparative-analysis/findings.md)
-- [Regulatory framework](comparative-analysis/regulatory-framework.md)
+- [Regulatory framework and Greek Law 5160/2024](comparative-analysis/regulatory-framework.md)
 - [Consolidated risk register](risk-assessment/risk-register.md)
-- [Source register](references/bibliography.md)
 
----
-**Last research review:** 25 December 2026  
-**Publication recommendation:** Audit all linked sources and update incident status before making the repository public.
+## Research methodology
+- [Research methodology](methodology/research-methodology.md)
+- [Evidence classification](methodology/evidence-classification.md)
+- [Scope and limitations](methodology/limitations.md)
+- [Source register and bibliography](references/bibliography.md)
+
+## Key analytical safeguards
+- Evidence labels are applied at claim level.
+- Official statements, independent reporting, allegations and inferences are distinguished.
+- The CrowdStrike report's Greek victim remains unnamed in the original publication. Media linkage to a named ministry is attributed, not treated as independently established.
+- The National Cybersecurity Authority's 1 December 2026 statement on ministry attack attempts is included alongside independent reporting.
+- The GSIS Java vulnerability remains an unverified hypothesis in the absence of public technical evidence identifying the affected product, version, exploit path and patch state.
+- Greek Law 5160/2024 is analysed using its actual Greek article numbering, including the central-government scope and public-administration penalty provisions.
+- No cyber incident is treated as automatic proof of a NIS2, GDPR or other legal infringement.
+
+## Scope and integrity statement
+This is an independent educational research project based on publicly available sources. It is not commissioned by a Greek public authority and is not an authorised security assessment, professional audit, legal opinion or regulatory investigation. No unauthorised systems were accessed. No confidential information, personal data or operationally sensitive credentials are reproduced.
+
+The risk register contains provisional analytical themes, not validated findings about internal systems or controls. Legal analysis is preliminary and does not determine liability. Only competent authorities and courts can make authoritative determinations within their jurisdiction.
+
+## Research status
+This release is a structured, source-led portfolio study. Some technical, judicial and regulatory questions remain unresolved because primary forensic evidence, internal control records and final decisions are not publicly available. Those limitations are stated rather than filled with speculation.
+
+**Last reviewed:** 25 December 2026  
+**Repository visibility:** Private pending owner audit and publication decision.
