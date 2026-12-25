@@ -54,8 +54,6 @@
 33. ISO. ISO/IEC 27001:2022, Information security management systems — Requirements. https://www.iso.org/standard/27001
 34. NIST. SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations. https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 
-41. National Cybersecurity Authority of Greece. “Ελληνική Νομοθεσία για την κυβερνοασφάλεια.” Official, current legislation register reviewed on 25 December 2026. The register lists Circular 28427/30 July 2026 on vulnerability management, Circular 20718/8 June 2026 on public-sector cybersecurity measures and Decision 37895 ΕΞ 2026, Government Gazette B' 7601/16 December 2026, on significant-incident classification and reporting. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
-
 ## G. Additional source records
 
 35. eKathimerini. “Bid to reopen Predator spyware investigation rejected.” 18 November 2026. Reports the Supreme Court Prosecutor's rejection of a September complaint seeking to reopen the archived investigation. https://www.ekathimerini.com/news/1321667/
@@ -81,6 +79,8 @@
 46. Greece. Joint Ministerial Decision 1689/2025, Government Gazette B' 2186, 6 May 2025, “National Cybersecurity Requirements Framework for Essential and Important Entities.” Official Gazette PDF: https://cyber.gov.gr/wp-content/uploads/2025/05/20250202186.pdf
 
 47. Greece. Decision 37895 ΕΞ 2026, Government Gazette B' 7601, 16 December 2026. “Criteria and conditions for classifying an incident as significant and specific terms and procedure for reporting significant incidents” under Law 5160/2024 and Commission Implementing Regulation (EU) 2024/2690. Official Gazette PDF: https://cyber.gov.gr/wp-content/uploads/2026/12/161216_%CE%A6%CE%95%CE%9A_%CE%A4%CE%95%CE%A5%CE%A7%CE%9F%CE%A3-%CE%92_%CE%91%CF%81-%CE%A6%CE%A5%CE%9B%CE%9B%CE%9F%CE%A5_7601_%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97_20260207601-1.pdf
+
+41. National Cybersecurity Authority of Greece. “Ελληνική Νομοθεσία για την κυβερνοασφάλεια.” Official, current legislation register reviewed on 25 December 2026. The register lists Circular 28427/30 July 2026 on vulnerability management, Circular 20718/8 June 2026 on public-sector cybersecurity measures and Decision 37895 ΕΞ 2026, Government Gazette B' 7601/16 December 2026, on significant-incident classification and reporting. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
 
 ## Source-quality and currency notes
 
