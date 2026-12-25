@@ -1,6 +1,6 @@
 # Bibliography and source register
 
-**Last checked:** 25 December 2026. The dedicated advisory, NCA newsletter and CERT-EU advisory were compared during the subsequent accuracy review; the apparent discrepancy is recorded in entries 9, 10 and 36. Dates are publication dates unless otherwise stated. The source register distinguishes primary legal/institutional material from independent reporting. Each source supports only the propositions stated in its own text.
+**Last checked:** 25 December 2026. The dedicated Java4Shell advisory, NCA newsletter and CERT-EU advisory were compared during the accuracy review; the technical discrepancy is recorded in entries 9, 10, 36 and 39. Dates are publication dates unless otherwise stated. The source register distinguishes primary legal/institutional material from independent reporting. Each source supports only the propositions stated in its own text.
 
 ## A. Predatorgate
 
@@ -68,13 +68,17 @@
 
 40. dormakaba. “Java4Shell OpenJDK Vulnerability,” Security Advisory DKSA-26-19-111, 19 November 2026. Describes CVE-2026-114938 as an out-of-bounds write in the OpenJDK Base64 decoder and documents affected product configurations. https://assets.ctfassets.net/y0dk4vkszqeh/4F51Ey69iW43D6vCG5Y4Qu/2ad71133a86f277a14c6f66ab25016b3/DKSA-26-19-111_Java4Shell_OpenJDK.pdf
 
-41. National Cybersecurity Authority of Greece. “Ελληνική Νομοθεσία για την κυβερνοασφάλεια.” Official legislation portal listing Law 5160/2024 and subsequent implementing instruments, including the 2025 registration and security-officer decisions and the 8 June 2026 public-sector implementation circular. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
-
 42. Greece. Joint Ministerial Decision 1381/2025, Government Gazette B' 463, 10 February 2025. Digital platform for registration of essential and important entities under Article 4 of Law 5160/2024. Listed by the National Cybersecurity Authority on its official legislation portal. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
 
-43. Greece. Joint Ministerial Decision 1899/2025, Government Gazette B' 4250, 5 August 2025. Qualifications, duties, incompatibilities and obligations of Information Systems and Communications Security Officers. Listed by the National Cybersecurity Authority on its official legislation portal. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
+43. Greece. Ministerial Decision 1899/2025, Government Gazette B' 4250, 5 August 2025. Qualifications, duties, incompatibilities and obligations of Information Systems and Communications Security Officers. Official Gazette PDF: https://cyber.gov.gr/wp-content/uploads/2025/08/%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97_%CE%A5%CE%A0%CE%9F%CE%A5%CE%A1%CE%93%CE%9F%CE%A5_1899_20250204250.pdf
 
-44. National Cybersecurity Authority of Greece. Circular 20718, 8 June 2026, “Implementation of cybersecurity measures by public-sector services falling within the scope of Law 5160/2024.” Listed by the Authority on its official legislation portal. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
+44. National Cybersecurity Authority of Greece. Circular 20718, 8 June 2026, “Implementation of cybersecurity measures by public-sector services falling within the scope of Law 5160/2024.” The circular addresses registration, MFA, email infrastructure and interim technical safeguards. It expressly states that the listed priority measures do not by themselves constitute full compliance with Law 5160/2024 and the National Cybersecurity Requirements Framework. Official PDF: https://cyber.gov.gr/wp-content/uploads/2026/09/%CE%A5%CE%BB%CE%BF%CF%80%CE%BF%CE%AF%CE%B7%CF%83%CE%B7-%CE%BC%CE%AD%CF%84%CF%81%CF%89%CE%BD-%CE%BA%CF%85%CE%B2%CE%B5%CF%81%CE%BD%CE%BF%CE%B1%CF%83%CF%86%CE%AC%CE%BB%CE%B5%CE%B9%CE%B1%CF%82-%CE%B1%CF%80%CF%8C-%CF%84%CE%BF-%CE%B4%CE%B7%CE%BC%CF%8C%CF%83%CE%B9%CE%BF-%CF%84%CE%BF%CE%BC%CE%AD%CE%B1.pdf
+
+45. National Cybersecurity Authority of Greece. Circular 28427, 30 July 2026, “Management of information-system vulnerabilities by essential entities under Law 5160/2024.” The circular addresses risk-based prioritisation, patch testing, vulnerability scanning, remediation and documented compensating measures. Official PDF: https://cyber.gov.gr/wp-content/uploads/2026/09/%CE%94%CE%B9%CE%B1%CF%87%CE%B5%CE%AF%CF%81%CE%B9%CF%83%CE%B7-%CE%B5%CF%85%CF%80%CE%B1%CE%B8%CE%B5%CE%B9%CF%8E%CE%BD-%CE%B1%CF%80%CF%8C-%CF%84%CE%B9%CF%82-%CE%B2%CE%B1%CF%83%CE%B9%CE%BA%CE%AD%CF%82-%CE%BF%CE%BD%CF%84%CF%8C%CF%84%CE%B7%CF%84%CE%B5%CF%82-%CF%84%CE%BF%CF%85-%CE%BD.-5160-2024.pdf
+
+46. Greece. Joint Ministerial Decision 1689/2025, Government Gazette B' 2186, 6 May 2025, “National Cybersecurity Requirements Framework for Essential and Important Entities.” Official Gazette PDF: https://cyber.gov.gr/wp-content/uploads/2025/05/20250202186.pdf
+
+47. Greece. Decision 37895 ΕΞ 2026, Government Gazette B' 7601, 16 December 2026. “Criteria and conditions for classifying an incident as significant and specific terms and procedure for reporting significant incidents” under Law 5160/2024 and Commission Implementing Regulation (EU) 2024/2690. Official Gazette PDF: https://cyber.gov.gr/wp-content/uploads/2026/12/161216_%CE%A6%CE%95%CE%9A_%CE%A4%CE%95%CE%A5%CE%A7%CE%9F%CE%A3-%CE%92_%CE%91%CF%81-%CE%A6%CE%A5%CE%9B%CE%9B%CE%9F%CE%A5_7601_%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97_20260207601-1.pdf
 
 ## Source-quality and currency notes
 
