@@ -22,7 +22,7 @@ The National Registry of Administrative Procedures (Mitos) describes a mandatory
 |---|---|---|
 | Article 14 | Management governance | Were cybersecurity measures approved and oversight exercised by the relevant management body? |
 | Article 15 | Risk-management measures | Were risk analysis, incident handling, business continuity, supply-chain, access-control and asset-management measures proportionate and operating? |
-| Article 16 | Significant-incident reporting | Did the incident meet the statutory significance criteria, and were notifications made within the applicable periods? |
+| Article 16 and Decision 37895 ΕΞ 2026 | Significant-incident reporting | Did the incident meet the statutory significance criteria, and were notifications made within the applicable periods? |
 | Articles 24–25 | Supervision and enforcement | Has the National Cybersecurity Authority initiated a formal supervisory process or issued findings? |
 | Article 26 | Administrative fines | Is there an established violation, the correct legal entity and a reasoned decision after the required hearing? |
 | Article 27 | Personal-data breach coordination | Did an established NIS2 breach also involve a personal-data breach requiring notification/coordination with the Hellenic Data Protection Authority? |
@@ -32,6 +32,8 @@ The National Registry of Administrative Procedures (Mitos) describes a mandatory
 **Ministry attempts:** The National Cybersecurity Authority's public statement refers to attempts against the Ministries of Foreign Affairs and Justice and says they were contained without spread to other networks or infrastructure. Reuters reported a qualified assessment that a known Chinese group may have been responsible. Neither source, as cited here, establishes an infringement of Articles 14, 15 or 16.
 
 **CrowdStrike's unnamed Greek victim:** The vendor report describes credential and VPN-related access at an unnamed Greek government entity. This may raise relevant Article 15 control questions if the affected legal entity was in scope. It cannot be attributed to either named Ministry without authoritative confirmation.
+
+Decision 37895 ΕΞ 2026 (Government Gazette B' 7601/16 December 2026) specifies significant-incident criteria and the reporting process. Covered entities must submit an early warning within 24 hours of awareness and an incident-notification report within 72 hours, followed by a final report within one month after the incident notification. The decision includes criteria for financial loss, trade secrets or classified information, serious harm, malicious unauthorised access capable of serious operational disruption and defined service-availability impacts. Its application to the reported ministry attempts depends on the responsible entity's scope and the facts of each incident [47]. The public record cited here does not disclose the ministries' formal significance assessments or reporting records.
 
 ## 5. Sanctions
 The statutory fine framework and due-process requirements are set out in the [central regulatory analysis](../../comparative-analysis/regulatory-framework.md). Article 26(8) may be relevant to covered public-administration entities under Article 3(2)(στ), subject to the statutory conditions. No infringement, supervisory finding or fine is established in the sources reviewed.
