@@ -1,7 +1,7 @@
 # Ministry-related incidents — NIS2 / Law 5160/2024 assessment
 
 ## 1. Executive conclusion
-Greek Law 5160/2024 is directly relevant to examine because Article 3(2)(f)(aa) includes central-government bodies regardless of size and Article 4(1)(d) classifies those entities as essential entities. The law also contains exclusions for specified public-administration activities and allows certain exemptions. The exact entity, function and system must therefore be identified before a breach can be assessed.
+Greek Law 5160/2024 is directly relevant to examine because Article 3(2)(στ)(στα) includes central-government bodies regardless of size and Article 4(1)(δ) classifies those entities as essential entities. The law also contains exclusions for specified public-administration activities and allows certain exemptions. The exact entity, function and system must therefore be identified before a breach can be assessed.
 
 The National Cybersecurity Authority's 1 December 2026 statement said attempts against the Ministries of Foreign Affairs and Justice were handled, critical systems were protected and effects did not spread. That statement is evidence of the Authority's public account of the response. It is not a published finding that every relevant NIS2 control operated effectively.
 
@@ -9,10 +9,10 @@ The National Cybersecurity Authority's 1 December 2026 statement said attempts a
 
 | Legal test | Statutory reference | Portfolio assessment |
 |---|---|---|
-| Central-government body | Article 3(2)(f)(aa), Law 5160/2024 | The two Ministries are central-government institutions. |
-| Essential-entity classification | Article 4(1)(d) | Central-government bodies referred to in Article 3(2)(f)(aa) are included in the essential-entity category. |
+| Central-government body | Article 3(2)(στ)(στα), Law 5160/2024 | The two Ministries are central-government institutions. |
+| Essential-entity classification | Article 4(1)(δ) | Central-government bodies referred to in Article 3(2)(στ)(στα) are included in the essential-entity category. |
 | Exclusion | Article 3(6) | Public-administration activities in national security, public order, defence or law enforcement are excluded as provided by the law. Apply to the particular entity/activity, not by assumption. |
-| Specific exemption | Article 30(2)(b) | Check whether a relevant joint ministerial decision has exempted a specific entity. No such decision has been identified in this portfolio. |
+| Specific exemption | Article 30(2)(β) | Check whether a relevant joint ministerial decision has exempted a specific entity. No such decision has been identified in this portfolio. |
 
 The National Registry of Administrative Procedures (Mitos) describes a mandatory registration process for entities within Law 5160/2024 and explicitly includes central-government bodies. This supports the importance of the statutory public-administration scope, but it does not prove that a particular system or department was registered or subject to every operational duty.
 
@@ -34,7 +34,7 @@ The National Registry of Administrative Procedures (Mitos) describes a mandatory
 **CrowdStrike's unnamed Greek victim:** The vendor report describes credential and VPN-related access at an unnamed Greek government entity. This may raise relevant Article 15 control questions if the affected legal entity was in scope. It cannot be attributed to either named Ministry without authoritative confirmation.
 
 ## 5. Public-administration sanctions
-Article 26(8) of Law 5160/2024 sets a specific fine range of €20,000 to €500,000 for covered public-administration entities referred to in Article 3(2)(f), including central-government bodies and first- and second-degree local-government organisations, that are subject to the obligations in Part A. This is distinct from the standard maximum fine ceilings in paragraphs 4 and 5 for other essential and important entities. Under Article 26(2), sanctions require a specifically reasoned decision after the affected party has been called to a hearing. This repository does not identify an imposed fine or predict one.
+Article 26(8) of Law 5160/2024 sets a specific fine range of €20,000 to €500,000 for covered public-administration entities referred to in Article 3(2)(στ), including central-government bodies and first- and second-degree local-government organisations, that are subject to the obligations in Part A. This is distinct from the standard maximum fine ceilings in paragraphs 4 and 5 for other essential and important entities. Under Article 26(2), sanctions require a specifically reasoned decision after the affected party has been called to a hearing. This repository does not identify an imposed fine or predict one.
 
 ## 6. Provisional assessment
 The law provides a clear framework for asking whether central-government entities had adequate governance, risk-management and incident-reporting arrangements. The public statement of containment is relevant but does not reveal the underlying control evidence. No breach, fine, or failure of a particular ministry control is established here.
