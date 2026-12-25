@@ -27,7 +27,7 @@ Law 5256/2025, Article 30, added Article 3(8A) to Law 5160/2024, excluding Highe
 
 Article 3(2)(στ)(στα) of Law 5160/2024 includes **central-government bodies**, as defined by reference to Law 4270/2014, regardless of size. Article 4(1)(δ) classifies the entities referred to in that provision as essential entities. The National Registry procedure published on the Greek Government's Mitos portal also expressly includes central-government bodies in the registration process.
 
-Article 3(6), however, excludes public-administration entities carrying out activities in national security, public order, defence or law enforcement, including specified criminal-law activities. Article 30(2)(β) permits exemptions by joint ministerial decision only for the entities and activities specified in that provision and subject to its statutory conditions. It is not a blanket exemption for government bodies. The precise entity, function and any applicable decision must therefore be checked. The existence of a cyber incident does not itself settle this scope analysis.
+Article 3(6), however, excludes public-administration entities carrying out activities in national security, public order, defence or law enforcement, including specified criminal-law activities. Article 30(2)(β) allows a joint ministerial decision to exempt specified entities from Articles 15 or 16 for the listed national-security, public-order, defence or law-enforcement activities or services. Where an entity carries out or provides only those activities or services, the provision also allows specified exemptions from Articles 4 and 19, subject to the statutory conditions. It is not a blanket exemption for government bodies. The precise entity, function and any applicable decision must therefore be checked. The existence of a cyber incident does not itself settle this scope analysis.
 
 For the Ministries of Foreign Affairs and Justice, their status as central-government bodies makes NIS2 a relevant legal framework to examine. This repository does **not** claim to have established their precise registration, system-level scope, any applicable exclusion or formal supervisory designation. Those matters require authoritative entity-level evidence.
 
@@ -90,6 +90,7 @@ NIS2, GDPR, ePrivacy and communications-confidentiality rules have different sco
 ## Primary legal sources
 - [Directive (EU) 2022/2555 (NIS2)](https://eur-lex.europa.eu/eli/dir/2022/2555/oj)
 - [Greek Law 5160/2024, official Gazette PDF](https://www.adae.gov.gr/images/nomothetiko-plaisio/N.5160-2024.pdf)
+- [Law 5256/2025, Articles 30–31, Government Gazette A' 223/2025](https://www.dsanet.gr/Epikairothta/Nomothesia/20250100223.pdf) [38]
 - [National Cybersecurity Authority: Greek cybersecurity legislation](https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/)
 - [Mitos: registration of essential and important entities under Law 5160/2024](https://mitos.gov.gr/index.php/%CE%94%CE%94:%CE%95%CE%B3%CE%B3%CF%81%CE%B1%CF%86%CE%AE_%CE%B2%CE%B1%CF%83%CE%B9%CE%BA%CF%8E%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%83%CE%B7%CE%BC%CE%B1%CE%BD%CF%84%CE%B9%CE%BA%CF%8E%CE%BD_%CE%BF%CE%BD%CF%84%CE%BF%CF%84%CE%AE%CF%84%CF%89%CE%BD_%CF%84%CE%BF%CF%85_%CE%BD._5160%2F2024_%28%CE%91%CE%84_195%29)
 - [GDPR, Regulation (EU) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
