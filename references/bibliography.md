@@ -70,7 +70,9 @@
 
 41. National Cybersecurity Authority of Greece. “Ελληνική Νομοθεσία για την κυβερνοασφάλεια.” Official, current legislation register reviewed on 25 December 2026. The register lists Circular 28427/30 July 2026 on vulnerability management, Circular 20718/8 June 2026 on public-sector cybersecurity measures and Decision 37895 ΕΞ 2026, Government Gazette B' 7601/16 December 2026, on significant-incident classification and reporting. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
 
-42. Greece. Joint Ministerial Decision 1381/2025, Government Gazette B' 463, 10 February 2025. Digital platform for registration of essential and important entities under Article 4 of Law 5160/2024. Listed by the National Cybersecurity Authority on its official legislation portal. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
+42. Greece. Joint Ministerial Decision 1381/2025, Government Gazette B' 463, 10 February 2025. Establishes the digital platform and registration procedure for essential and important entities under Article 4 of Law 5160/2024. Article 3(1)(β) expressly includes central-government bodies as defined by Article 14(1)(γ) of Law 4270/2014. Official Gazette PDF: https://api.et.gr/apiFEK/2/2025/463/pdf
+
+48. Greece. Joint Ministerial Decision 1645/2025, Government Gazette B' 1882, 15 April 2025. Amends Article 9 of Decision 1381/2025 by extending the deadlines for entity information submissions to 30 May 2025. It does not replace the underlying registration decision. Official Gazette PDF: https://api.et.gr/apiFEK/2/2025/1882/pdf
 
 43. Greece. Ministerial Decision 1899/2025, Government Gazette B' 4250, 5 August 2025. Qualifications, duties, incompatibilities and obligations of Information Systems and Communications Security Officers. Official Gazette PDF: https://cyber.gov.gr/wp-content/uploads/2025/08/%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97_%CE%A5%CE%A0%CE%9F%CE%A5%CE%A1%CE%93%CE%9F%CE%A5_1899_20250204250.pdf
 
@@ -80,7 +82,9 @@
 
 46. Greece. Joint Ministerial Decision 1689/2025, Government Gazette B' 2186, 6 May 2025, “National Cybersecurity Requirements Framework for Essential and Important Entities.” Official Gazette PDF: https://cyber.gov.gr/wp-content/uploads/2025/05/20250202186.pdf
 
-47. Greece. Decision 37895 ΕΞ 2026, Government Gazette B' 7601, 16 December 2026. “Criteria and conditions for classifying an incident as significant and specific terms and procedure for reporting significant incidents” under Law 5160/2024 and Commission Implementing Regulation (EU) 2024/2690. Official Gazette PDF: https://cyber.gov.gr/wp-content/uploads/2026/12/161216_%CE%A6%CE%95%CE%9A_%CE%A4%CE%95%CE%A5%CE%A7%CE%9F%CE%A3-%CE%92_%CE%91%CF%81-%CE%A6%CE%A5%CE%9B%CE%9B%CE%9F%CE%A5_7601_%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97_20260207601-1.pdf
+47. Greece. Decision 37895 ΕΞ 2026, dated 11 December 2026 and published in Government Gazette B' 7601 on 16 December 2026. “Criteria and conditions for classifying an incident as significant and specific terms and procedure for reporting significant incidents” under Law 5160/2024 and Commission Implementing Regulation (EU) 2024/2690. Official Gazette PDF: https://cyber.gov.gr/wp-content/uploads/2026/12/161216_%CE%A6%CE%95%CE%9A_%CE%A4%CE%95%CE%A5%CE%A7%CE%9F%CE%A3-%CE%92_%CE%91%CF%81-%CE%A6%CE%A5%CE%9B%CE%9B%CE%9F%CE%A5_7601_%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97_20260207601-1.pdf
+
+49. Cybersecurity and Infrastructure Security Agency (CISA). “Critical Java Vulnerability Requires Immediate Patching,” 17 November 2026. Official US government alert describing CVE-2026-114938 (Java4Shell) as a memory-corruption vulnerability in the x86-64 HotSpot JVM Base64 decoder, with potential unauthenticated remote code execution under specified conditions. https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching
 
 
 
