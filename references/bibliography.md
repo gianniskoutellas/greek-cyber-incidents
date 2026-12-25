@@ -68,6 +68,8 @@
 
 40. dormakaba. “Java4Shell OpenJDK Vulnerability,” Security Advisory DKSA-26-19-111, 19 November 2026. Describes CVE-2026-114938 as an out-of-bounds write in the OpenJDK Base64 decoder and documents affected product configurations. https://assets.ctfassets.net/y0dk4vkszqeh/4F51Ey69iW43D6vCG5Y4Qu/2ad71133a86f277a14c6f66ab25016b3/DKSA-26-19-111_Java4Shell_OpenJDK.pdf
 
+41. National Cybersecurity Authority of Greece. “Ελληνική Νομοθεσία για την κυβερνοασφάλεια.” Official, current legislation register reviewed on 25 December 2026. The register lists Circular 28427/30 July 2026 on vulnerability management, Circular 20718/8 June 2026 on public-sector cybersecurity measures and Decision 37895 ΕΞ 2026, Government Gazette B' 7601/16 December 2026, on significant-incident classification and reporting. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
+
 42. Greece. Joint Ministerial Decision 1381/2025, Government Gazette B' 463, 10 February 2025. Digital platform for registration of essential and important entities under Article 4 of Law 5160/2024. Listed by the National Cybersecurity Authority on its official legislation portal. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
 
 43. Greece. Ministerial Decision 1899/2025, Government Gazette B' 4250, 5 August 2025. Qualifications, duties, incompatibilities and obligations of Information Systems and Communications Security Officers. Official Gazette PDF: https://cyber.gov.gr/wp-content/uploads/2025/08/%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97_%CE%A5%CE%A0%CE%9F%CE%A5%CE%A1%CE%93%CE%9F%CE%A5_1899_20250204250.pdf
@@ -81,7 +83,6 @@
 47. Greece. Decision 37895 ΕΞ 2026, Government Gazette B' 7601, 16 December 2026. “Criteria and conditions for classifying an incident as significant and specific terms and procedure for reporting significant incidents” under Law 5160/2024 and Commission Implementing Regulation (EU) 2024/2690. Official Gazette PDF: https://cyber.gov.gr/wp-content/uploads/2026/12/161216_%CE%A6%CE%95%CE%9A_%CE%A4%CE%95%CE%A5%CE%A7%CE%9F%CE%A3-%CE%92_%CE%91%CF%81-%CE%A6%CE%A5%CE%9B%CE%9B%CE%9F%CE%A5_7601_%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97_20260207601-1.pdf
 
 
-41. National Cybersecurity Authority of Greece. “Ελληνική Νομοθεσία για την κυβερνοασφάλεια.” Official, current legislation register reviewed on 25 December 2026. The register lists Circular 28427/30 July 2026 on vulnerability management, Circular 20718/8 June 2026 on public-sector cybersecurity measures and Decision 37895 ΕΞ 2026, Government Gazette B' 7601/16 December 2026, on significant-incident classification and reporting. https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/
 
 ## Source-quality and currency notes
 
