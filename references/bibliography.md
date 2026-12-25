@@ -82,11 +82,12 @@
 
 47. Greece. Decision 37895 ΕΞ 2026, dated 11 December 2026 and published in Government Gazette B' 7601 on 16 December 2026. “Criteria and conditions for classifying an incident as significant and specific terms and procedure for reporting significant incidents” under Law 5160/2024 and Commission Implementing Regulation (EU) 2024/2690. Official Gazette PDF: https://cyber.gov.gr/wp-content/uploads/2026/12/161216_%CE%A6%CE%95%CE%9A_%CE%A4%CE%95%CE%A5%CE%A7%CE%9F%CE%A3-%CE%92_%CE%91%CF%81-%CE%A6%CE%A5%CE%9B%CE%9B%CE%9F%CE%A5_7601_%CE%91%CE%A0%CE%9F%CE%A6%CE%91%CE%A3%CE%97_20260207601-1.pdf
 
+48. Greece. Joint Ministerial Decision 1645/2025, Government Gazette B' 1882, 15 April 2025. Amends Article 9 of Decision 1381/2025 by extending the deadlines for entity information submissions to 30 May 2025. It does not replace the underlying registration decision. Official Gazette PDF: https://api.et.gr/apiFEK/2/2025/1882/pdf
+
 49. Cybersecurity and Infrastructure Security Agency (CISA). “Critical Java Vulnerability Requires Immediate Patching,” 17 November 2026. Official US government alert describing CVE-2026-114938 (Java4Shell) as a memory-corruption vulnerability in the x86-64 HotSpot JVM Base64 decoder, with potential unauthenticated remote code execution under specified conditions. https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching
 
 
 
-48. Greece. Joint Ministerial Decision 1645/2025, Government Gazette B' 1882, 15 April 2025. Amends Article 9 of Decision 1381/2025 by extending the deadlines for entity information submissions to 30 May 2025. It does not replace the underlying registration decision. Official Gazette PDF: https://api.et.gr/apiFEK/2/2025/1882/pdf
 
 ## Source-quality and currency notes
 
